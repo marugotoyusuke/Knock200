@@ -1,46 +1,44 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>基礎プロ 後期100本ノック</title>
-  <meta name="description" content="基礎プログラミング後期の練習問題集。n進数からdo-while文まで70問を公開中。">
-  <link rel="stylesheet" href="./styles.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>基礎プロ 後期100本ノック</title>
+<meta content="基礎プログラミング後期の練習問題集。n進数からdo-while文まで70問を公開中。" name="description"/>
+<link href="./styles.css" rel="stylesheet"/>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="ページ先頭へ">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span>KAMIYAMA<br>MARUGOTO<br>KOSEN</span>
-    </a>
-    <nav class="top-nav" aria-label="ページ内ナビゲーション">
-      <a href="#about">概要</a>
-      <a href="#knocks">後期100本</a>
-      <a href="#usage">使い方</a>
-      
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="hero" aria-labelledby="page-title">
-      <div class="hero-copy">
-        <p class="eyebrow">C LANGUAGE PRACTICE / SECOND SEMESTER</p>
-        <h1 id="page-title">基礎プロ 後期100本ノック</h1>
-        <p class="lead">後期の学習範囲をもとにしたC言語の練習問題集です。n進数からdo-while文まで、少しずつ難しくなる順番に並べています。現在は70問を公開中です。残り30問はポインタ学習後に追加予定です。<br>特に指定がない限り、入力値が正しい形式で入力されるものとしてよいです。まずは「動くプログラムを書く」ことを優先してください。</p>
-      </div>
-      <div class="hero-panel" aria-label="問題数と範囲">
-        <span>002</span>
-        <strong>70</strong>
-        <small>KNOCKS / 100（公開中）</small>
-      </div>
-    </section>
-
-    <section class="overview" id="about" aria-label="学習範囲">
-      <div class="section-heading">
-        <p>STEPS</p>
-        <h2>基礎から順番に積む</h2>
-      </div>
-      <ul class="stats-grid">
+<header class="site-header">
+<a aria-label="ページ先頭へ" class="brand" href="#top">
+<span aria-hidden="true" class="brand-mark"></span>
+<span>KAMIYAMA<br/>MARUGOTO<br/>KOSEN</span>
+</a>
+<nav aria-label="ページ内ナビゲーション" class="top-nav">
+<a href="#about">概要</a>
+<a href="#knocks">後期100本</a>
+<a href="#usage">使い方</a>
+<a href="./answers.html">解答例</a></nav>
+</header>
+<main id="top">
+<section aria-labelledby="page-title" class="hero">
+<div class="hero-copy">
+<p class="eyebrow">C LANGUAGE PRACTICE / SECOND SEMESTER</p>
+<h1 id="page-title">基礎プロ 後期100本ノック</h1>
+<p class="lead">後期の学習範囲をもとにしたC言語の練習問題集です。n進数からdo-while文まで、少しずつ難しくなる順番に並べています。現在は70問を公開中です。残り30問はポインタ学習後に追加予定です。<br/>特に指定がない限り、入力値が正しい形式で入力されるものとしてよいです。まずは「動くプログラムを書く」ことを優先してください。</p>
+</div>
+<div aria-label="問題数と範囲" class="hero-panel">
+<span>002</span>
+<strong>70</strong>
+<small>KNOCKS / 100（公開中）</small>
+</div>
+</section>
+<section aria-label="学習範囲" class="overview" id="about">
+<div class="section-heading">
+<p>STEPS</p>
+<h2>基礎から順番に積む</h2>
+</div>
+<ul class="stats-grid">
 <li><span>n進数</span><strong>10</strong><small>2進数・10進数・16進数</small></li>
 <li><span>文字コード</span><strong>10</strong><small>ASCII・暗号</small></li>
 <li><span>数値-文字列変換</span><strong>10</strong><small>数字の文字・コピー</small></li>
@@ -49,411 +47,406 @@
 <li><span>変数の寿命</span><strong>7</strong><small>static・戻り値</small></li>
 <li><span>do-while</span><strong>10</strong><small>入力制限・総合演習</small></li>
 </ul>
-    </section>
-
-    <section class="usage" id="usage" aria-labelledby="usage-title">
-      <div class="section-heading">
-        <p>HOW TO USE</p>
-        <h2 id="usage-title">使い方</h2>
-      </div>
-      <ol>
-        <li>各問題は <code>late00.c</code> から <code>late69.c</code> のようなファイル名で作成する。</li>
+</section>
+<section aria-labelledby="usage-title" class="usage" id="usage">
+<div class="section-heading">
+<p>HOW TO USE</p>
+<h2 id="usage-title">使い方</h2>
+</div>
+<ol>
+<li>各問題は <code>late00.c</code> から <code>late69.c</code> のようなファイル名で作成する。</li>
 <li>コンパイル例: <code>gcc late00.c -o late00</code></li>
 <li>実行例: <code>./late00</code></li>
 <li>表示文は完全一致でなくてもよいが、結果が分かるように表示する。特に指定がなければ、文字列は空白なしのASCII文字で最大19文字、整数演算はintの範囲内とする。文字列の結合先には十分な容量を確保すること。</li>
-      </ol>
-    </section>
-
-    <section class="workspace" id="knocks" aria-labelledby="knocks-title">
-      <aside class="control-panel">
-        <div>
-          <p class="panel-label">PROGRESS</p>
-          <strong><span id="done-count">0</span> / 70</strong>
-          <progress id="progress" value="0" max="70"></progress>
-        </div>
-        <div>
-          <label class="panel-label" for="search">SEARCH</label>
-          <input id="search" type="search" placeholder="例: strlen, static, No. 56">
-        </div>
-        <div class="filters" aria-label="カテゴリで絞り込み">
-          <button class="filter-button active" type="button" data-filter="all"><span>すべて</span><small>70問</small></button>
-<button class="filter-button" type="button" data-filter="n進数"><span>n進数</span><small>2進数・10進数・16進数</small></button>
-<button class="filter-button" type="button" data-filter="文字コード"><span>文字コード</span><small>ASCII・暗号</small></button>
-<button class="filter-button" type="button" data-filter="数値-文字列変換"><span>数値-文字列変換</span><small>数字の文字・コピー</small></button>
-<button class="filter-button" type="button" data-filter="文字列操作関数"><span>文字列操作関数</span><small>strlen / strcpy / strcat / strcmp</small></button>
-<button class="filter-button" type="button" data-filter="変数のスコープ"><span>変数のスコープ</span><small>ローカル・グローバル</small></button>
-<button class="filter-button" type="button" data-filter="変数の寿命"><span>変数の寿命</span><small>static・戻り値</small></button>
-<button class="filter-button" type="button" data-filter="do-while"><span>do-while</span><small>入力制限・総合演習</small></button>
-        </div>
-      </aside>
-
-      <div class="problem-area">
-        <div class="section-heading">
-          <p>PROBLEMS</p>
-          <h2 id="knocks-title">後期100本ノック（70問公開中）</h2>
-        </div>
-        <div class="problem-grid">
-      <article class="problem-card" id="knock-00" data-group="n進数" data-search="00 2進数の表記 `0b1010` を使って整数を初期化し、10進数で表示せよ。 n進数 2進数・10進数・16進数">
-        <div class="problem-meta"><span class="problem-number">No. 00</span><span class="problem-group">n進数</span></div>
-        <h3>2進数の表記</h3><p><code>0b1010</code> を使って整数を初期化し、10進数で表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="00"><span>完了</span></label><a href="#knock-00" aria-label="No. 00へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-01" data-group="n進数" data-search="01 16進数の表記 `0x3F` を使って整数を初期化し、10進数で表示せよ。 n進数 2進数・10進数・16進数">
-        <div class="problem-meta"><span class="problem-number">No. 01</span><span class="problem-group">n進数</span></div>
-        <h3>16進数の表記</h3><p><code>0x3F</code> を使って整数を初期化し、10進数で表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="01"><span>完了</span></label><a href="#knock-01" aria-label="No. 01へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-02" data-group="n進数" data-search="02 16進数表示 0〜255の整数を入力し、`%x` を使って16進数で表示せよ。 n進数 2進数・10進数・16進数">
-        <div class="problem-meta"><span class="problem-number">No. 02</span><span class="problem-group">n進数</span></div>
-        <h3>16進数表示</h3><p>0〜255の整数を入力し、<code>%x</code> を使って16進数で表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="02"><span>完了</span></label><a href="#knock-02" aria-label="No. 02へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-03" data-group="n進数" data-search="03 16進数入力 2桁以内の16進数を `%x` で 変数に入力し、10進数で表示せよ。 n進数 2進数・10進数・16進数">
-        <div class="problem-meta"><span class="problem-number">No. 03</span><span class="problem-group">n進数</span></div>
-        <h3>16進数入力</h3><p>2桁以内の16進数を <code>%x</code> を使って入力し、10進数で表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="03"><span>完了</span></label><a href="#knock-03" aria-label="No. 03へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-04" data-group="n進数" data-search="04 4桁の2進数 4桁の2進数を文字列として入力し、10進数に変換せよ。 n進数 2進数・10進数・16進数">
-        <div class="problem-meta"><span class="problem-number">No. 04</span><span class="problem-group">n進数</span></div>
-        <h3>4桁の2進数</h3><p>4桁の2進数を文字列として入力し、10進数に変換せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="04"><span>完了</span></label><a href="#knock-04" aria-label="No. 04へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-05" data-group="n進数" data-search="05 8桁の2進数 8桁の2進数を文字列として入力し、10進数に変換せよ。 n進数 2進数・10進数・16進数">
-        <div class="problem-meta"><span class="problem-number">No. 05</span><span class="problem-group">n進数</span></div>
-        <h3>8桁の2進数</h3><p>8桁の2進数を文字列として入力し、10進数に変換せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="05"><span>完了</span></label><a href="#knock-05" aria-label="No. 05へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-06" data-group="n進数" data-search="06 10進数から2進数 0〜255の整数を入力し、先頭の0も含めて8桁の2進数で表示せよ。 n進数 2進数・10進数・16進数">
-        <div class="problem-meta"><span class="problem-number">No. 06</span><span class="problem-group">n進数</span></div>
-        <h3>10進数から2進数</h3><p>0〜255の整数を入力し、先頭の0も含めて8桁の2進数で表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="06"><span>完了</span></label><a href="#knock-06" aria-label="No. 06へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-07" data-group="n進数" data-search="07 2進数から16進数 4桁の2進数を文字列として入力し、16進数1桁で表示せよ。 n進数 2進数・10進数・16進数">
-        <div class="problem-meta"><span class="problem-number">No. 07</span><span class="problem-group">n進数</span></div>
-        <h3>2進数から16進数</h3><p>4桁の2進数を文字列として入力し、16進数1桁で表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="07"><span>完了</span></label><a href="#knock-07" aria-label="No. 07へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-08" data-group="n進数" data-search="08 16進数から2進数 2桁の16進数を入力し、8桁の2進数で表示せよ。 n進数 2進数・10進数・16進数">
-        <div class="problem-meta"><span class="problem-number">No. 08</span><span class="problem-group">n進数</span></div>
-        <h3>16進数から2進数</h3><p>2桁の16進数を入力し、8桁の2進数で表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="08"><span>完了</span></label><a href="#knock-08" aria-label="No. 08へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-09" data-group="n進数" data-search="09 binary_str関数 0〜255の整数を受け取り、8桁の2進数を表示する `binary_str` 関数を作成し、mainから呼び出せ。 n進数 2進数・10進数・16進数">
-        <div class="problem-meta"><span class="problem-number">No. 09</span><span class="problem-group">n進数</span></div>
-        <h3>binary_str関数</h3><p>0〜255の整数を受け取り、8桁の2進数を表示する <code>binary_str</code> 関数を作成し、mainから呼び出せ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="09"><span>完了</span></label><a href="#knock-09" aria-label="No. 09へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-10" data-group="文字コード" data-search="10 文字コード表示 英数字1文字を入力し、ASCIIコードを10進数と16進数で表示せよ。 文字コード ASCII・暗号">
-        <div class="problem-meta"><span class="problem-number">No. 10</span><span class="problem-group">文字コード</span></div>
-        <h3>文字コード表示</h3><p>英数字1文字を入力し、ASCIIコードを10進数と16進数で表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="10"><span>完了</span></label><a href="#knock-10" aria-label="No. 10へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-11" data-group="文字コード" data-search="11 コードから文字 32〜126の整数を入力し、対応するASCII文字を表示せよ。 文字コード ASCII・暗号">
-        <div class="problem-meta"><span class="problem-number">No. 11</span><span class="problem-group">文字コード</span></div>
-        <h3>コードから文字</h3><p>32〜126の整数を入力し、対応するASCII文字を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="11"><span>完了</span></label><a href="#knock-11" aria-label="No. 11へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-12" data-group="文字コード" data-search="12 小文字一覧 文字コードを利用して a〜z を順番に表示せよ。 文字コード ASCII・暗号">
-        <div class="problem-meta"><span class="problem-number">No. 12</span><span class="problem-group">文字コード</span></div>
-        <h3>小文字一覧</h3><p>文字コードを利用して a〜z を順番に表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="12"><span>完了</span></label><a href="#knock-12" aria-label="No. 12へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-13" data-group="文字コード" data-search="13 大文字一覧 A〜Z と各文字のASCIIコードを10進数で表示せよ。 文字コード ASCII・暗号">
-        <div class="problem-meta"><span class="problem-number">No. 13</span><span class="problem-group">文字コード</span></div>
-        <h3>大文字一覧</h3><p>A〜Z と各文字のASCIIコードを10進数で表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="13"><span>完了</span></label><a href="#knock-13" aria-label="No. 13へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-14" data-group="文字コード" data-search="14 大文字から小文字 大文字1文字を入力し、文字コードの差を利用して小文字に変換せよ。 文字コード ASCII・暗号">
-        <div class="problem-meta"><span class="problem-number">No. 14</span><span class="problem-group">文字コード</span></div>
-        <h3>大文字から小文字</h3><p>大文字1文字を入力し、文字コードの差を利用して小文字に変換せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="14"><span>完了</span></label><a href="#knock-14" aria-label="No. 14へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-15" data-group="文字コード" data-search="15 小文字から大文字 小文字1文字を入力し、大文字に変換せよ。 文字コード ASCII・暗号">
-        <div class="problem-meta"><span class="problem-number">No. 15</span><span class="problem-group">文字コード</span></div>
-        <h3>小文字から大文字</h3><p>小文字1文字を入力し、大文字に変換せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="15"><span>完了</span></label><a href="#knock-15" aria-label="No. 15へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-16" data-group="文字コード" data-search="16 文字の種類 英数字1文字を入力し、大文字・小文字・数字のいずれかを判定せよ。 文字コード ASCII・暗号">
-        <div class="problem-meta"><span class="problem-number">No. 16</span><span class="problem-group">文字コード</span></div>
-        <h3>文字の種類</h3><p>英数字1文字を入力し、大文字・小文字・数字のいずれかを判定せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="16"><span>完了</span></label><a href="#knock-16" aria-label="No. 16へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-17" data-group="文字コード" data-search="17 文字列のコード 英字の文字列（最大19文字）を入力し、各文字とASCIIコードを表示せよ。 文字コード ASCII・暗号">
-        <div class="problem-meta"><span class="problem-number">No. 17</span><span class="problem-group">文字コード</span></div>
-        <h3>文字列のコード</h3><p>英字の文字列（最大19文字）を入力し、各文字とASCIIコードを表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="17"><span>完了</span></label><a href="#knock-17" aria-label="No. 17へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-18" data-group="文字コード" data-search="18 シーザー暗号 小文字1文字と16進数の鍵（16進数で00〜19）を入力し、鍵の分だけ文字をずらせ。zの次はaとする。 文字コード ASCII・暗号">
-        <div class="problem-meta"><span class="problem-number">No. 18</span><span class="problem-group">文字コード</span></div>
-        <h3>シーザー暗号</h3><p>小文字1文字と16進数の鍵（16進数で00〜19）を入力し、鍵の分だけ文字をずらせ。zの次はaとする。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="18"><span>完了</span></label><a href="#knock-18" aria-label="No. 18へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-19" data-group="文字コード" data-search="19 文字列の暗号化 小文字のみの文字列（最大19文字）と鍵（0〜25の整数）を入力し、各文字をシーザー暗号で変換せよ。 文字コード ASCII・暗号">
-        <div class="problem-meta"><span class="problem-number">No. 19</span><span class="problem-group">文字コード</span></div>
-        <h3>文字列の暗号化</h3><p>小文字のみの文字列（最大19文字）と鍵（0〜25の整数）を入力し、各文字をシーザー暗号で変換せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="19"><span>完了</span></label><a href="#knock-19" aria-label="No. 19へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-20" data-group="数値-文字列変換" data-search="20 数値のコピー 整数を変数xに入力し、yに代入してyを表示せよ。 数値-文字列変換 数字の文字・コピー">
-        <div class="problem-meta"><span class="problem-number">No. 20</span><span class="problem-group">数値-文字列変換</span></div>
-        <h3>数値のコピー</h3><p>整数を変数xに入力し、yに代入してyを表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="20"><span>完了</span></label><a href="#knock-20" aria-label="No. 20へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-21" data-group="数値-文字列変換" data-search="21 数字の文字から整数 数字1文字を入力し、`&#x27;0&#x27;` を利用して整数に変換し、その2倍を表示せよ。 数値-文字列変換 数字の文字・コピー">
-        <div class="problem-meta"><span class="problem-number">No. 21</span><span class="problem-group">数値-文字列変換</span></div>
-        <h3>数字の文字から整数</h3><p>数字1文字を入力し、<code>&#x27;0&#x27;</code> を利用して整数に変換し、その2倍を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="21"><span>完了</span></label><a href="#knock-21" aria-label="No. 21へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-22" data-group="数値-文字列変換" data-search="22 整数から数字の文字 0〜9の整数を入力し、対応する数字の文字に変換して `%c` で表示せよ。 数値-文字列変換 数字の文字・コピー">
-        <div class="problem-meta"><span class="problem-number">No. 22</span><span class="problem-group">数値-文字列変換</span></div>
-        <h3>整数から数字の文字</h3><p>0〜9の整数を入力し、対応する数字の文字に変換して <code>%c</code> で表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="22"><span>完了</span></label><a href="#knock-22" aria-label="No. 22へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-23" data-group="数値-文字列変換" data-search="23 2桁の数値変換 数字2文字の文字列を入力し、整数に変換して1を加えた値を表示せよ。 数値-文字列変換 数字の文字・コピー">
-        <div class="problem-meta"><span class="problem-number">No. 23</span><span class="problem-group">数値-文字列変換</span></div>
-        <h3>2桁の数値変換</h3><p>数字2文字の文字列を入力し、整数に変換して1を加えた値を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="23"><span>完了</span></label><a href="#knock-23" aria-label="No. 23へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-24" data-group="数値-文字列変換" data-search="24 数字の文字列の数値変換 1〜6桁の数字の文字列を入力し、繰り返し処理で整数に変換せよ。文字コードを利用すること。 数値-文字列変換 数字の文字・コピー">
-        <div class="problem-meta"><span class="problem-number">No. 24</span><span class="problem-group">数値-文字列変換</span></div>
-        <h3>数字の文字列の数値変換</h3><p>1〜6桁の数字の文字列を入力し、繰り返し処理で整数に変換せよ。文字コードを利用すること。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="24"><span>完了</span></label><a href="#knock-24" aria-label="No. 24へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-25" data-group="数値-文字列変換" data-search="25 数字の合計 1〜19桁の数字の文字列を入力し、各桁の数字の合計を表示せよ。 数値-文字列変換 数字の文字・コピー">
-        <div class="problem-meta"><span class="problem-number">No. 25</span><span class="problem-group">数値-文字列変換</span></div>
-        <h3>数字の合計</h3><p>1〜19桁の数字の文字列を入力し、各桁の数字の合計を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="25"><span>完了</span></label><a href="#knock-25" aria-label="No. 25へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-26" data-group="数値-文字列変換" data-search="26 文字列のコピー 英字の文字列（最大19文字）を入力し、別の文字配列に1文字ずつコピーして表示せよ。文字列操作関数は使わないこと。 数値-文字列変換 数字の文字・コピー">
-        <div class="problem-meta"><span class="problem-number">No. 26</span><span class="problem-group">数値-文字列変換</span></div>
-        <h3>文字列のコピー</h3><p>英字の文字列（最大19文字）を入力し、別の文字配列に1文字ずつコピーして表示せよ。文字列操作関数は使わないこと。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="26"><span>完了</span></label><a href="#knock-26" aria-label="No. 26へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-27" data-group="数値-文字列変換" data-search="27 文字列の長さ 英字の文字列（最大19文字）の長さを終端文字まで数えて表示せよ。strlenは使わないこと。 数値-文字列変換 数字の文字・コピー">
-        <div class="problem-meta"><span class="problem-number">No. 27</span><span class="problem-group">数値-文字列変換</span></div>
-        <h3>文字列の長さ</h3><p>英字の文字列（最大19文字）の長さを終端文字まで数えて表示せよ。strlenは使わないこと。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="27"><span>完了</span></label><a href="#knock-27" aria-label="No. 27へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-28" data-group="数値-文字列変換" data-search="28 逆順コピー 英字の文字列（最大19文字）を別の配列に逆順でコピーして表示せよ。文字列操作関数は使わないこと。 数値-文字列変換 数字の文字・コピー">
-        <div class="problem-meta"><span class="problem-number">No. 28</span><span class="problem-group">数値-文字列変換</span></div>
-        <h3>逆順コピー</h3><p>英字の文字列（最大19文字）を別の配列に逆順でコピーして表示せよ。文字列操作関数は使わないこと。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="28"><span>完了</span></label><a href="#knock-28" aria-label="No. 28へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-29" data-group="数値-文字列変換" data-search="29 整数から文字列 0〜9999の整数を入力し、数字の文字の配列に変換して表示せよ。文字コードを利用すること。 数値-文字列変換 数字の文字・コピー">
-        <div class="problem-meta"><span class="problem-number">No. 29</span><span class="problem-group">数値-文字列変換</span></div>
-        <h3>整数から文字列</h3><p>0〜9999の整数を入力し、数字の文字の配列に変換して表示せよ。文字コードを利用すること。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="29"><span>完了</span></label><a href="#knock-29" aria-label="No. 29へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-30" data-group="文字列操作関数" data-search="30 strlen 英字の文字列を入力し、`strlen` を使って文字数を表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 30</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>strlen</h3><p>英字の文字列を入力し、<code>strlen</code> を使って文字数を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="30"><span>完了</span></label><a href="#knock-30" aria-label="No. 30へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-31" data-group="文字列操作関数" data-search="31 最後の文字 空でない英字の文字列を入力し、`strlen` を使って最後の文字を表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 31</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>最後の文字</h3><p>空でない英字の文字列を入力し、<code>strlen</code> を使って最後の文字を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="31"><span>完了</span></label><a href="#knock-31" aria-label="No. 31へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-32" data-group="文字列操作関数" data-search="32 中央の文字 奇数文字の英字の文字列を入力し、`strlen` を使って中央の1文字を表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 32</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>中央の文字</h3><p>奇数文字の英字の文字列を入力し、<code>strlen</code> を使って中央の1文字を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="32"><span>完了</span></label><a href="#knock-32" aria-label="No. 32へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-33" data-group="文字列操作関数" data-search="33 長い文字列 2つの英字の文字列を入力し、文字数が多い方を表示せよ。同じ長さなら両方表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 33</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>長い文字列</h3><p>2つの英字の文字列を入力し、文字数が多い方を表示せよ。同じ長さなら両方表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="33"><span>完了</span></label><a href="#knock-33" aria-label="No. 33へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-34" data-group="文字列操作関数" data-search="34 逆順表示 英字の文字列を入力し、`strlen` を利用して逆順に表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 34</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>逆順表示</h3><p>英字の文字列を入力し、<code>strlen</code> を利用して逆順に表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="34"><span>完了</span></label><a href="#knock-34" aria-label="No. 34へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-35" data-group="文字列操作関数" data-search="35 strcpy 英字の文字列を入力し、`strcpy` を使って別の配列にコピーして表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 35</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>strcpy</h3><p>英字の文字列を入力し、<code>strcpy</code> を使って別の配列にコピーして表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="35"><span>完了</span></label><a href="#knock-35" aria-label="No. 35へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-36" data-group="文字列操作関数" data-search="36 先頭3文字 3文字以上の英字の文字列を入力し、`strncpy` で先頭3文字を別の配列にコピーして終端文字を付け、表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 36</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>先頭3文字</h3><p>3文字以上の英字の文字列を入力し、<code>strncpy</code> で先頭3文字を別の配列にコピーして終端文字を付け、表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="36"><span>完了</span></label><a href="#knock-36" aria-label="No. 36へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-37" data-group="文字列操作関数" data-search="37 strcat 2つの英字の文字列を入力し、`strcat` で結合して表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 37</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>strcat</h3><p>2つの英字の文字列を入力し、<code>strcat</code> で結合して表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="37"><span>完了</span></label><a href="#knock-37" aria-label="No. 37へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-38" data-group="文字列操作関数" data-search="38 フルネーム 名字と名前を英字で入力し、`strcpy` と `strcat` で名字・空白・名前の順に結合せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 38</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>フルネーム</h3><p>名字と名前を英字で入力し、<code>strcpy</code> と <code>strcat</code> で名字・空白・名前の順に結合せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="38"><span>完了</span></label><a href="#knock-38" aria-label="No. 38へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-39" data-group="文字列操作関数" data-search="39 strncat 2つの英字の文字列を入力し、1つ目に2つ目の先頭最大3文字を `strncat` で追加せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 39</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>strncat</h3><p>2つの英字の文字列を入力し、1つ目に2つ目の先頭最大3文字を <code>strncat</code> で追加せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="39"><span>完了</span></label><a href="#knock-39" aria-label="No. 39へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-40" data-group="文字列操作関数" data-search="40 strcmp 2つの英字の文字列を入力し、`strcmp` で一致するか判定せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 40</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>strcmp</h3><p>2つの英字の文字列を入力し、<code>strcmp</code> で一致するか判定せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="40"><span>完了</span></label><a href="#knock-40" aria-label="No. 40へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-41" data-group="文字列操作関数" data-search="41 辞書順比較 2つの小文字の文字列を入力し、`strcmp` で辞書順が先の方を表示せよ。同じならsameと表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 41</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>辞書順比較</h3><p>2つの小文字の文字列を入力し、<code>strcmp</code> で辞書順が先の方を表示せよ。同じならsameと表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="41"><span>完了</span></label><a href="#knock-41" aria-label="No. 41へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-42" data-group="文字列操作関数" data-search="42 先頭3文字の判定 英字の文字列を入力し、`strncmp` を使って先頭がabcか判定せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 42</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>先頭3文字の判定</h3><p>英字の文字列を入力し、<code>strncmp</code> を使って先頭がabcか判定せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="42"><span>完了</span></label><a href="#knock-42" aria-label="No. 42へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-43" data-group="文字列操作関数" data-search="43 短い順に結合 2つの英字の文字列を短い順に結合して別の配列に保存せよ。同じ長さなら入力順とする。文字列操作関数を使うこと。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 43</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>短い順に結合</h3><p>2つの英字の文字列を短い順に結合して別の配列に保存せよ。同じ長さなら入力順とする。文字列操作関数を使うこと。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="43"><span>完了</span></label><a href="#knock-43" aria-label="No. 43へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-44" data-group="文字列操作関数" data-search="44 名前の検索 5人の英字名を配列に入力し、検索名と一致する人数を `strcmp` で数えよ。 文字列操作関数 strlen / strcpy / strcat / strcmp">
-        <div class="problem-meta"><span class="problem-number">No. 44</span><span class="problem-group">文字列操作関数</span></div>
-        <h3>名前の検索</h3><p>5人の英字名を配列に入力し、検索名と一致する人数を <code>strcmp</code> で数えよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="44"><span>完了</span></label><a href="#knock-44" aria-label="No. 44へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-45" data-group="変数のスコープ" data-search="45 ローカル変数 mainと別関数でそれぞれローカル変数xを宣言し、mainでは10、別関数では20を表示せよ。 変数のスコープ ローカル・グローバル">
-        <div class="problem-meta"><span class="problem-number">No. 45</span><span class="problem-group">変数のスコープ</span></div>
-        <h3>ローカル変数</h3><p>mainと別関数でそれぞれローカル変数xを宣言し、mainでは10、別関数では20を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="45"><span>完了</span></label><a href="#knock-45" aria-label="No. 45へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-46" data-group="変数のスコープ" data-search="46 変数のスコープ mainでxを10に初期化し、if文の中（条件は常に成立するものとする）で別のxを20に初期化せよ。if文の中と外でxを表示せよ。 変数のスコープ ローカル・グローバル">
-        <div class="problem-meta"><span class="problem-number">No. 46</span><span class="problem-group">変数のスコープ</span></div>
-        <h3>変数のスコープ</h3><p>mainでxを10に初期化し、if文の中（条件は常に成立するものとする）で別のxを20に初期化せよ。if文の中と外でxを表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="46"><span>完了</span></label><a href="#knock-46" aria-label="No. 46へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-47" data-group="変数のスコープ" data-search="47 繰り返し回数 for文で1〜10を表示し、終了後にfor文で使った変数を利用して繰り返し回数10を表示せよ。 変数のスコープ ローカル・グローバル">
-        <div class="problem-meta"><span class="problem-number">No. 47</span><span class="problem-group">変数のスコープ</span></div>
-        <h3>繰り返し回数</h3><p>for文で1〜10を表示し、終了後にfor文で使った変数を利用して繰り返し回数10を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="47"><span>完了</span></label><a href="#knock-47" aria-label="No. 47へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-48" data-group="変数のスコープ" data-search="48 戻り値で受け渡す 整数を3倍して返すtriple関数を作り、mainで入力した整数の3倍を表示せよ。グローバル変数は使わないこと。 変数のスコープ ローカル・グローバル">
-        <div class="problem-meta"><span class="problem-number">No. 48</span><span class="problem-group">変数のスコープ</span></div>
-        <h3>戻り値で受け渡す</h3><p>整数を3倍して返すtriple関数を作り、mainで入力した整数の3倍を表示せよ。グローバル変数は使わないこと。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="48"><span>完了</span></label><a href="#knock-48" aria-label="No. 48へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-49" data-group="変数のスコープ" data-search="49 グローバル変数 グローバル変数scoreを0で初期化し、add関数を3回呼び出して毎回10加算し、mainで最終値を表示せよ。 変数のスコープ ローカル・グローバル">
-        <div class="problem-meta"><span class="problem-number">No. 49</span><span class="problem-group">変数のスコープ</span></div>
-        <h3>グローバル変数</h3><p>グローバル変数scoreを0で初期化し、add関数を3回呼び出して毎回10加算し、mainで最終値を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="49"><span>完了</span></label><a href="#knock-49" aria-label="No. 49へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-50" data-group="変数のスコープ" data-search="50 グローバル変数の合計 グローバル変数x,yに整数を入力し、add関数で合計をグローバル変数zに保存せよ。 変数のスコープ ローカル・グローバル">
-        <div class="problem-meta"><span class="problem-number">No. 50</span><span class="problem-group">変数のスコープ</span></div>
-        <h3>グローバル変数の合計</h3><p>グローバル変数x,yに整数を入力し、add関数で合計をグローバル変数zに保存せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="50"><span>完了</span></label><a href="#knock-50" aria-label="No. 50へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-51" data-group="変数のスコープ" data-search="51 1からnの合計 グローバル変数nに1〜100を入力し、goukei関数で1〜nの合計をグローバル変数sumに保存せよ。 変数のスコープ ローカル・グローバル">
-        <div class="problem-meta"><span class="problem-number">No. 51</span><span class="problem-group">変数のスコープ</span></div>
-        <h3>1からnの合計</h3><p>グローバル変数nに1〜100を入力し、goukei関数で1〜nの合計をグローバル変数sumに保存せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="51"><span>完了</span></label><a href="#knock-51" aria-label="No. 51へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-52" data-group="変数のスコープ" data-search="52 同名の変数 グローバル変数xを100、mainのローカル変数xを10とし、別関数とmainでそれぞれのxを表示せよ。 変数のスコープ ローカル・グローバル">
-        <div class="problem-meta"><span class="problem-number">No. 52</span><span class="problem-group">変数のスコープ</span></div>
-        <h3>同名の変数</h3><p>グローバル変数xを100、mainのローカル変数xを10とし、別関数とmainでそれぞれのxを表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="52"><span>完了</span></label><a href="#knock-52" aria-label="No. 52へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-53" data-group="変数の寿命" data-search="53 ローカル変数の寿命 関数内で通常のローカル変数countを0に初期化し、1加えて表示する関数を3回呼び出せ。 変数の寿命 static・戻り値">
-        <div class="problem-meta"><span class="problem-number">No. 53</span><span class="problem-group">変数の寿命</span></div>
-        <h3>ローカル変数の寿命</h3><p>関数内で通常のローカル変数countを0に初期化し、1加えて表示する関数を3回呼び出せ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="53"><span>完了</span></label><a href="#knock-53" aria-label="No. 53へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-54" data-group="変数の寿命" data-search="54 HPの更新 HP100をdamage関数内で20減らし、戻り値を使ってmainのHPを80にせよ。グローバル変数は使わないこと。 変数の寿命 static・戻り値">
-        <div class="problem-meta"><span class="problem-number">No. 54</span><span class="problem-group">変数の寿命</span></div>
-        <h3>HPの更新</h3><p>HP100をdamage関数内で20減らし、戻り値を使ってmainのHPを80にせよ。グローバル変数は使わないこと。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="54"><span>完了</span></label><a href="#knock-54" aria-label="No. 54へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-55" data-group="変数の寿命" data-search="55 static変数と回数 staticなローカル変数countを使い、関数を呼ぶたびに1、2、3と表示せよ。 変数の寿命 static・戻り値">
-        <div class="problem-meta"><span class="problem-number">No. 55</span><span class="problem-group">変数の寿命</span></div>
-        <h3>static変数と回数</h3><p>staticなローカル変数countを使い、関数を呼ぶたびに1、2、3と表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="55"><span>完了</span></label><a href="#knock-55" aria-label="No. 55へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-56" data-group="変数の寿命" data-search="56 整理券 `ticket()` を5回呼び出し、static変数で整理券番号1〜5を発行せよ。 変数の寿命 static・戻り値">
-        <div class="problem-meta"><span class="problem-number">No. 56</span><span class="problem-group">変数の寿命</span></div>
-        <h3>整理券</h3><p><code>ticket()</code> を5回呼び出し、static変数で整理券番号1〜5を発行せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="56"><span>完了</span></label><a href="#knock-56" aria-label="No. 56へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-57" data-group="変数の寿命" data-search="57 これまでの合計 整数を受け取る関数を作成し、static変数でこれまでの合計を保存して呼び出すたびに表示せよ。5回入力すること。 変数の寿命 static・戻り値">
-        <div class="problem-meta"><span class="problem-number">No. 57</span><span class="problem-group">変数の寿命</span></div>
-        <h3>これまでの合計</h3><p>整数を受け取る関数を作成し、static変数でこれまでの合計を保存して呼び出すたびに表示せよ。5回入力すること。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="57"><span>完了</span></label><a href="#knock-57" aria-label="No. 57へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-58" data-group="変数の寿命" data-search="58 関数ごとの回数 attack関数とmagic関数を作り、それぞれstatic変数で独立した呼び出し回数を表示せよ。交互に3回ずつ呼び出すこと。 変数の寿命 static・戻り値">
-        <div class="problem-meta"><span class="problem-number">No. 58</span><span class="problem-group">変数の寿命</span></div>
-        <h3>関数ごとの回数</h3><p>attack関数とmagic関数を作り、それぞれstatic変数で独立した呼び出し回数を表示せよ。交互に3回ずつ呼び出すこと。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="58"><span>完了</span></label><a href="#knock-58" aria-label="No. 58へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-59" data-group="変数の寿命" data-search="59 自動販売機 1本150円のジュースを10回購入する処理を関数化し、static変数で販売本数と売上を表示せよ。5本ごとに在庫確認を表示せよ。 変数の寿命 static・戻り値">
-        <div class="problem-meta"><span class="problem-number">No. 59</span><span class="problem-group">変数の寿命</span></div>
-        <h3>自動販売機</h3><p>1本150円のジュースを10回購入する処理を関数化し、static変数で販売本数と売上を表示せよ。5本ごとに在庫確認を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="59"><span>完了</span></label><a href="#knock-59" aria-label="No. 59へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-60" data-group="do-while" data-search="60 入力制限 do-while文を使い、1〜100の整数が入力されるまで再入力を求めよ。 do-while 入力制限・総合演習">
-        <div class="problem-meta"><span class="problem-number">No. 60</span><span class="problem-group">do-while</span></div>
-        <h3>入力制限</h3><p>do-while文を使い、1〜100の整数が入力されるまで再入力を求めよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="60"><span>完了</span></label><a href="#knock-60" aria-label="No. 60へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-61" data-group="do-while" data-search="61 パスワード do-while文とstrcmpを使い、英数字のパスワードabc123が入力されるまで再入力を求めよ。 do-while 入力制限・総合演習">
-        <div class="problem-meta"><span class="problem-number">No. 61</span><span class="problem-group">do-while</span></div>
-        <h3>パスワード</h3><p>do-while文とstrcmpを使い、英数字のパスワードabc123が入力されるまで再入力を求めよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="61"><span>完了</span></label><a href="#knock-61" aria-label="No. 61へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-62" data-group="do-while" data-search="62 メニュー do-while文を使い、1でHello、2でHelpを表示し、0で終了するメニューを作成せよ。 do-while 入力制限・総合演習">
-        <div class="problem-meta"><span class="problem-number">No. 62</span><span class="problem-group">do-while</span></div>
-        <h3>メニュー</h3><p>do-while文を使い、1でHello、2でHelpを表示し、0で終了するメニューを作成せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="62"><span>完了</span></label><a href="#knock-62" aria-label="No. 62へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-63" data-group="do-while" data-search="63 合計と入力回数 do-while文で正の整数を入力し、毎回継続するか（1/0）を確認し、終了時に合計と入力回数を表示せよ。 do-while 入力制限・総合演習">
-        <div class="problem-meta"><span class="problem-number">No. 63</span><span class="problem-group">do-while</span></div>
-        <h3>合計と入力回数</h3><p>do-while文で正の整数を入力し、毎回継続するか（1/0）を確認し、終了時に合計と入力回数を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="63"><span>完了</span></label><a href="#knock-63" aria-label="No. 63へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-64" data-group="do-while" data-search="64 買い物 do-while文で商品の正の整数価格を入力し、毎回現在の合計を表示せよ。継続確認1/0で終了し、購入点数と合計を表示せよ。 do-while 入力制限・総合演習">
-        <div class="problem-meta"><span class="problem-number">No. 64</span><span class="problem-group">do-while</span></div>
-        <h3>買い物</h3><p>do-while文で商品の正の整数価格を入力し、毎回現在の合計を表示せよ。継続確認1/0で終了し、購入点数と合計を表示せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="64"><span>完了</span></label><a href="#knock-64" aria-label="No. 64へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-65" data-group="do-while" data-search="65 割引会計 買い物の合計が1000円以上なら10%割引し、1円未満を切り捨てた支払額を表示せよ。do-while文を使うこと。 do-while 入力制限・総合演習">
-        <div class="problem-meta"><span class="problem-number">No. 65</span><span class="problem-group">do-while</span></div>
-        <h3>割引会計</h3><p>買い物の合計が1000円以上なら10%割引し、1円未満を切り捨てた支払額を表示せよ。do-while文を使うこと。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="65"><span>完了</span></label><a href="#knock-65" aria-label="No. 65へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-66" data-group="do-while" data-search="66 繰り返し計算 do-while文で2整数と演算子+または-を入力して計算し、継続確認1/0で繰り返せ。 do-while 入力制限・総合演習">
-        <div class="problem-meta"><span class="problem-number">No. 66</span><span class="problem-group">do-while</span></div>
-        <h3>繰り返し計算</h3><p>do-while文で2整数と演算子+または-を入力して計算し、継続確認1/0で繰り返せ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="66"><span>完了</span></label><a href="#knock-66" aria-label="No. 66へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-67" data-group="do-while" data-search="67 サイコロ do-while文でサイコロを振り、6が出るまで繰り返して回数を表示せよ。randとsrand(time(NULL))を使うこと。 do-while 入力制限・総合演習">
-        <div class="problem-meta"><span class="problem-number">No. 67</span><span class="problem-group">do-while</span></div>
-        <h3>サイコロ</h3><p>do-while文でサイコロを振り、6が出るまで繰り返して回数を表示せよ。randとsrand(time(NULL))を使うこと。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="67"><span>完了</span></label><a href="#knock-67" aria-label="No. 67へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-68" data-group="do-while" data-search="68 発券メニュー do-while文で1なら発券、0なら終了とし、ticket関数のstatic変数で整理券番号を管理せよ。 do-while 入力制限・総合演習">
-        <div class="problem-meta"><span class="problem-number">No. 68</span><span class="problem-group">do-while</span></div>
-        <h3>発券メニュー</h3><p>do-while文で1なら発券、0なら終了とし、ticket関数のstatic変数で整理券番号を管理せよ。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="68"><span>完了</span></label><a href="#knock-68" aria-label="No. 68へのリンク">#</a></div>
-      </article>
-      <article class="problem-card" id="knock-69" data-group="do-while" data-search="69 ポイントカード do-while文で購入金額（正の整数）を入力し、100円につき1ポイントを付与せよ。関数内のstatic変数でこれまでの合計ポイントを保存し、毎回表示せよ。継続確認1/0で終了すること。 do-while 入力制限・総合演習">
-        <div class="problem-meta"><span class="problem-number">No. 69</span><span class="problem-group">do-while</span></div>
-        <h3>ポイントカード</h3><p>do-while文で購入金額（正の整数）を入力し、100円につき1ポイントを付与せよ。関数内のstatic変数でこれまでの合計ポイントを保存し、毎回表示せよ。継続確認1/0で終了すること。</p>
-        <div class="problem-actions"><label class="check-label"><input type="checkbox" data-check="69"><span>完了</span></label><a href="#knock-69" aria-label="No. 69へのリンク">#</a></div>
-      </article>
-        </div>
-        <p class="empty-state" id="empty-state" hidden>条件に合う問題がありません。</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <span>基礎プロ 後期100本ノック</span>
-    <span>C / KAMIYAMA MARUGOTO KOSEN STYLE</span>
-  </footer>
-
-  <script src="./app.js"></script>
+</ol>
+</section>
+<section aria-labelledby="knocks-title" class="workspace" id="knocks">
+<aside class="control-panel">
+<div>
+<p class="panel-label">PROGRESS</p>
+<strong><span id="done-count">0</span> / 70</strong>
+<progress id="progress" max="70" value="0"></progress>
+</div>
+<div>
+<label class="panel-label" for="search">SEARCH</label>
+<input id="search" placeholder="例: strlen, static, No. 56" type="search"/>
+</div>
+<div aria-label="カテゴリで絞り込み" class="filters">
+<button class="filter-button active" data-filter="all" type="button"><span>すべて</span><small>70問</small></button>
+<button class="filter-button" data-filter="n進数" type="button"><span>n進数</span><small>2進数・10進数・16進数</small></button>
+<button class="filter-button" data-filter="文字コード" type="button"><span>文字コード</span><small>ASCII・暗号</small></button>
+<button class="filter-button" data-filter="数値-文字列変換" type="button"><span>数値-文字列変換</span><small>数字の文字・コピー</small></button>
+<button class="filter-button" data-filter="文字列操作関数" type="button"><span>文字列操作関数</span><small>strlen / strcpy / strcat / strcmp</small></button>
+<button class="filter-button" data-filter="変数のスコープ" type="button"><span>変数のスコープ</span><small>ローカル・グローバル</small></button>
+<button class="filter-button" data-filter="変数の寿命" type="button"><span>変数の寿命</span><small>static・戻り値</small></button>
+<button class="filter-button" data-filter="do-while" type="button"><span>do-while</span><small>入力制限・総合演習</small></button>
+</div>
+</aside>
+<div class="problem-area">
+<div class="section-heading">
+<p>PROBLEMS</p>
+<h2 id="knocks-title">後期100本ノック（70問公開中）</h2>
+</div>
+<div class="problem-grid">
+<article class="problem-card" data-group="n進数" data-search="00 2進数の表記 `0b1010` を使って整数を初期化し、10進数で表示せよ。 n進数 2進数・10進数・16進数" id="knock-00">
+<div class="problem-meta"><span class="problem-number">No. 00</span><span class="problem-group">n進数</span></div>
+<h3>2進数の表記</h3><p><code>0b1010</code> を使って整数を初期化し、10進数で表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="00" type="checkbox"/><span>完了</span></label><a aria-label="No. 00へのリンク" href="#knock-00">#</a><a href="./answers.html#knock-00" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="n進数" data-search="01 16進数の表記 `0x3F` を使って整数を初期化し、10進数で表示せよ。 n進数 2進数・10進数・16進数" id="knock-01">
+<div class="problem-meta"><span class="problem-number">No. 01</span><span class="problem-group">n進数</span></div>
+<h3>16進数の表記</h3><p><code>0x3F</code> を使って整数を初期化し、10進数で表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="01" type="checkbox"/><span>完了</span></label><a aria-label="No. 01へのリンク" href="#knock-01">#</a><a href="./answers.html#knock-01" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="n進数" data-search="02 16進数表示 0〜255の整数を入力し、`%x` を使って16進数で表示せよ。 n進数 2進数・10進数・16進数" id="knock-02">
+<div class="problem-meta"><span class="problem-number">No. 02</span><span class="problem-group">n進数</span></div>
+<h3>16進数表示</h3><p>0〜255の整数を入力し、<code>%x</code> を使って16進数で表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="02" type="checkbox"/><span>完了</span></label><a aria-label="No. 02へのリンク" href="#knock-02">#</a><a href="./answers.html#knock-02" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="n進数" data-search="03 16進数入力 2桁以内の16進数を `%x` で 変数に入力し、10進数で表示せよ。 n進数 2進数・10進数・16進数" id="knock-03">
+<div class="problem-meta"><span class="problem-number">No. 03</span><span class="problem-group">n進数</span></div>
+<h3>16進数入力</h3><p>2桁以内の16進数を <code>%x</code> を使って入力し、10進数で表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="03" type="checkbox"/><span>完了</span></label><a aria-label="No. 03へのリンク" href="#knock-03">#</a><a href="./answers.html#knock-03" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="n進数" data-search="04 4桁の2進数 4桁の2進数を文字列として入力し、10進数に変換せよ。 n進数 2進数・10進数・16進数" id="knock-04">
+<div class="problem-meta"><span class="problem-number">No. 04</span><span class="problem-group">n進数</span></div>
+<h3>4桁の2進数</h3><p>4桁の2進数を文字列として入力し、10進数に変換せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="04" type="checkbox"/><span>完了</span></label><a aria-label="No. 04へのリンク" href="#knock-04">#</a><a href="./answers.html#knock-04" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="n進数" data-search="05 8桁の2進数 8桁の2進数を文字列として入力し、10進数に変換せよ。 n進数 2進数・10進数・16進数" id="knock-05">
+<div class="problem-meta"><span class="problem-number">No. 05</span><span class="problem-group">n進数</span></div>
+<h3>8桁の2進数</h3><p>8桁の2進数を文字列として入力し、10進数に変換せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="05" type="checkbox"/><span>完了</span></label><a aria-label="No. 05へのリンク" href="#knock-05">#</a><a href="./answers.html#knock-05" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="n進数" data-search="06 10進数から2進数 0〜255の整数を入力し、先頭の0も含めて8桁の2進数で表示せよ。 n進数 2進数・10進数・16進数" id="knock-06">
+<div class="problem-meta"><span class="problem-number">No. 06</span><span class="problem-group">n進数</span></div>
+<h3>10進数から2進数</h3><p>0〜255の整数を入力し、先頭の0も含めて8桁の2進数で表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="06" type="checkbox"/><span>完了</span></label><a aria-label="No. 06へのリンク" href="#knock-06">#</a><a href="./answers.html#knock-06" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="n進数" data-search="07 2進数から16進数 4桁の2進数を文字列として入力し、16進数1桁で表示せよ。 n進数 2進数・10進数・16進数" id="knock-07">
+<div class="problem-meta"><span class="problem-number">No. 07</span><span class="problem-group">n進数</span></div>
+<h3>2進数から16進数</h3><p>4桁の2進数を文字列として入力し、16進数1桁で表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="07" type="checkbox"/><span>完了</span></label><a aria-label="No. 07へのリンク" href="#knock-07">#</a><a href="./answers.html#knock-07" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="n進数" data-search="08 16進数から2進数 2桁の16進数を入力し、8桁の2進数で表示せよ。 n進数 2進数・10進数・16進数" id="knock-08">
+<div class="problem-meta"><span class="problem-number">No. 08</span><span class="problem-group">n進数</span></div>
+<h3>16進数から2進数</h3><p>2桁の16進数を入力し、8桁の2進数で表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="08" type="checkbox"/><span>完了</span></label><a aria-label="No. 08へのリンク" href="#knock-08">#</a><a href="./answers.html#knock-08" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="n進数" data-search="09 binary_str関数 0〜255の整数を受け取り、8桁の2進数を表示する `binary_str` 関数を作成し、mainから呼び出せ。 n進数 2進数・10進数・16進数" id="knock-09">
+<div class="problem-meta"><span class="problem-number">No. 09</span><span class="problem-group">n進数</span></div>
+<h3>binary_str関数</h3><p>0〜255の整数を受け取り、8桁の2進数を表示する <code>binary_str</code> 関数を作成し、mainから呼び出せ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="09" type="checkbox"/><span>完了</span></label><a aria-label="No. 09へのリンク" href="#knock-09">#</a><a href="./answers.html#knock-09" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字コード" data-search="10 文字コード表示 英数字1文字を入力し、ASCIIコードを10進数と16進数で表示せよ。 文字コード ASCII・暗号" id="knock-10">
+<div class="problem-meta"><span class="problem-number">No. 10</span><span class="problem-group">文字コード</span></div>
+<h3>文字コード表示</h3><p>英数字1文字を入力し、ASCIIコードを10進数と16進数で表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="10" type="checkbox"/><span>完了</span></label><a aria-label="No. 10へのリンク" href="#knock-10">#</a><a href="./answers.html#knock-10" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字コード" data-search="11 コードから文字 32〜126の整数を入力し、対応するASCII文字を表示せよ。 文字コード ASCII・暗号" id="knock-11">
+<div class="problem-meta"><span class="problem-number">No. 11</span><span class="problem-group">文字コード</span></div>
+<h3>コードから文字</h3><p>32〜126の整数を入力し、対応するASCII文字を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="11" type="checkbox"/><span>完了</span></label><a aria-label="No. 11へのリンク" href="#knock-11">#</a><a href="./answers.html#knock-11" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字コード" data-search="12 小文字一覧 文字コードを利用して a〜z を順番に表示せよ。 文字コード ASCII・暗号" id="knock-12">
+<div class="problem-meta"><span class="problem-number">No. 12</span><span class="problem-group">文字コード</span></div>
+<h3>小文字一覧</h3><p>文字コードを利用して a〜z を順番に表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="12" type="checkbox"/><span>完了</span></label><a aria-label="No. 12へのリンク" href="#knock-12">#</a><a href="./answers.html#knock-12" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字コード" data-search="13 大文字一覧 A〜Z と各文字のASCIIコードを10進数で表示せよ。 文字コード ASCII・暗号" id="knock-13">
+<div class="problem-meta"><span class="problem-number">No. 13</span><span class="problem-group">文字コード</span></div>
+<h3>大文字一覧</h3><p>A〜Z と各文字のASCIIコードを10進数で表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="13" type="checkbox"/><span>完了</span></label><a aria-label="No. 13へのリンク" href="#knock-13">#</a><a href="./answers.html#knock-13" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字コード" data-search="14 大文字から小文字 大文字1文字を入力し、文字コードの差を利用して小文字に変換せよ。 文字コード ASCII・暗号" id="knock-14">
+<div class="problem-meta"><span class="problem-number">No. 14</span><span class="problem-group">文字コード</span></div>
+<h3>大文字から小文字</h3><p>大文字1文字を入力し、文字コードの差を利用して小文字に変換せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="14" type="checkbox"/><span>完了</span></label><a aria-label="No. 14へのリンク" href="#knock-14">#</a><a href="./answers.html#knock-14" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字コード" data-search="15 小文字から大文字 小文字1文字を入力し、大文字に変換せよ。 文字コード ASCII・暗号" id="knock-15">
+<div class="problem-meta"><span class="problem-number">No. 15</span><span class="problem-group">文字コード</span></div>
+<h3>小文字から大文字</h3><p>小文字1文字を入力し、大文字に変換せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="15" type="checkbox"/><span>完了</span></label><a aria-label="No. 15へのリンク" href="#knock-15">#</a><a href="./answers.html#knock-15" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字コード" data-search="16 文字の種類 英数字1文字を入力し、大文字・小文字・数字のいずれかを判定せよ。 文字コード ASCII・暗号" id="knock-16">
+<div class="problem-meta"><span class="problem-number">No. 16</span><span class="problem-group">文字コード</span></div>
+<h3>文字の種類</h3><p>英数字1文字を入力し、大文字・小文字・数字のいずれかを判定せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="16" type="checkbox"/><span>完了</span></label><a aria-label="No. 16へのリンク" href="#knock-16">#</a><a href="./answers.html#knock-16" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字コード" data-search="17 文字列のコード 英字の文字列（最大19文字）を入力し、各文字とASCIIコードを表示せよ。 文字コード ASCII・暗号" id="knock-17">
+<div class="problem-meta"><span class="problem-number">No. 17</span><span class="problem-group">文字コード</span></div>
+<h3>文字列のコード</h3><p>英字の文字列（最大19文字）を入力し、各文字とASCIIコードを表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="17" type="checkbox"/><span>完了</span></label><a aria-label="No. 17へのリンク" href="#knock-17">#</a><a href="./answers.html#knock-17" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字コード" data-search="18 シーザー暗号 小文字1文字と16進数の鍵（16進数で00〜19）を入力し、鍵の分だけ文字をずらせ。zの次はaとする。 文字コード ASCII・暗号" id="knock-18">
+<div class="problem-meta"><span class="problem-number">No. 18</span><span class="problem-group">文字コード</span></div>
+<h3>シーザー暗号</h3><p>小文字1文字と16進数の鍵（16進数で00〜19）を入力し、鍵の分だけ文字をずらせ。zの次はaとする。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="18" type="checkbox"/><span>完了</span></label><a aria-label="No. 18へのリンク" href="#knock-18">#</a><a href="./answers.html#knock-18" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字コード" data-search="19 文字列の暗号化 小文字のみの文字列（最大19文字）と鍵（0〜25の整数）を入力し、各文字をシーザー暗号で変換せよ。 文字コード ASCII・暗号" id="knock-19">
+<div class="problem-meta"><span class="problem-number">No. 19</span><span class="problem-group">文字コード</span></div>
+<h3>文字列の暗号化</h3><p>小文字のみの文字列（最大19文字）と鍵（0〜25の整数）を入力し、各文字をシーザー暗号で変換せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="19" type="checkbox"/><span>完了</span></label><a aria-label="No. 19へのリンク" href="#knock-19">#</a><a href="./answers.html#knock-19" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="数値-文字列変換" data-search="20 数値のコピー 整数を変数xに入力し、yに代入してyを表示せよ。 数値-文字列変換 数字の文字・コピー" id="knock-20">
+<div class="problem-meta"><span class="problem-number">No. 20</span><span class="problem-group">数値-文字列変換</span></div>
+<h3>数値のコピー</h3><p>整数を変数xに入力し、yに代入してyを表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="20" type="checkbox"/><span>完了</span></label><a aria-label="No. 20へのリンク" href="#knock-20">#</a><a href="./answers.html#knock-20" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="数値-文字列変換" data-search="21 数字の文字から整数 数字1文字を入力し、`'0'` を利用して整数に変換し、その2倍を表示せよ。 数値-文字列変換 数字の文字・コピー" id="knock-21">
+<div class="problem-meta"><span class="problem-number">No. 21</span><span class="problem-group">数値-文字列変換</span></div>
+<h3>数字の文字から整数</h3><p>数字1文字を入力し、<code>'0'</code> を利用して整数に変換し、その2倍を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="21" type="checkbox"/><span>完了</span></label><a aria-label="No. 21へのリンク" href="#knock-21">#</a><a href="./answers.html#knock-21" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="数値-文字列変換" data-search="22 整数から数字の文字 0〜9の整数を入力し、対応する数字の文字に変換して `%c` で表示せよ。 数値-文字列変換 数字の文字・コピー" id="knock-22">
+<div class="problem-meta"><span class="problem-number">No. 22</span><span class="problem-group">数値-文字列変換</span></div>
+<h3>整数から数字の文字</h3><p>0〜9の整数を入力し、対応する数字の文字に変換して <code>%c</code> で表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="22" type="checkbox"/><span>完了</span></label><a aria-label="No. 22へのリンク" href="#knock-22">#</a><a href="./answers.html#knock-22" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="数値-文字列変換" data-search="23 2桁の数値変換 数字2文字の文字列を入力し、整数に変換して1を加えた値を表示せよ。 数値-文字列変換 数字の文字・コピー" id="knock-23">
+<div class="problem-meta"><span class="problem-number">No. 23</span><span class="problem-group">数値-文字列変換</span></div>
+<h3>2桁の数値変換</h3><p>数字2文字の文字列を入力し、整数に変換して1を加えた値を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="23" type="checkbox"/><span>完了</span></label><a aria-label="No. 23へのリンク" href="#knock-23">#</a><a href="./answers.html#knock-23" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="数値-文字列変換" data-search="24 数字の文字列の数値変換 1〜6桁の数字の文字列を入力し、繰り返し処理で整数に変換せよ。文字コードを利用すること。 数値-文字列変換 数字の文字・コピー" id="knock-24">
+<div class="problem-meta"><span class="problem-number">No. 24</span><span class="problem-group">数値-文字列変換</span></div>
+<h3>数字の文字列の数値変換</h3><p>1〜6桁の数字の文字列を入力し、繰り返し処理で整数に変換せよ。文字コードを利用すること。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="24" type="checkbox"/><span>完了</span></label><a aria-label="No. 24へのリンク" href="#knock-24">#</a><a href="./answers.html#knock-24" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="数値-文字列変換" data-search="25 数字の合計 1〜19桁の数字の文字列を入力し、各桁の数字の合計を表示せよ。 数値-文字列変換 数字の文字・コピー" id="knock-25">
+<div class="problem-meta"><span class="problem-number">No. 25</span><span class="problem-group">数値-文字列変換</span></div>
+<h3>数字の合計</h3><p>1〜19桁の数字の文字列を入力し、各桁の数字の合計を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="25" type="checkbox"/><span>完了</span></label><a aria-label="No. 25へのリンク" href="#knock-25">#</a><a href="./answers.html#knock-25" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="数値-文字列変換" data-search="26 文字列のコピー 英字の文字列（最大19文字）を入力し、別の文字配列に1文字ずつコピーして表示せよ。文字列操作関数は使わないこと。 数値-文字列変換 数字の文字・コピー" id="knock-26">
+<div class="problem-meta"><span class="problem-number">No. 26</span><span class="problem-group">数値-文字列変換</span></div>
+<h3>文字列のコピー</h3><p>英字の文字列（最大19文字）を入力し、別の文字配列に1文字ずつコピーして表示せよ。文字列操作関数は使わないこと。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="26" type="checkbox"/><span>完了</span></label><a aria-label="No. 26へのリンク" href="#knock-26">#</a><a href="./answers.html#knock-26" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="数値-文字列変換" data-search="27 文字列の長さ 英字の文字列（最大19文字）の長さを終端文字まで数えて表示せよ。strlenは使わないこと。 数値-文字列変換 数字の文字・コピー" id="knock-27">
+<div class="problem-meta"><span class="problem-number">No. 27</span><span class="problem-group">数値-文字列変換</span></div>
+<h3>文字列の長さ</h3><p>英字の文字列（最大19文字）の長さを終端文字まで数えて表示せよ。strlenは使わないこと。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="27" type="checkbox"/><span>完了</span></label><a aria-label="No. 27へのリンク" href="#knock-27">#</a><a href="./answers.html#knock-27" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="数値-文字列変換" data-search="28 逆順コピー 英字の文字列（最大19文字）を別の配列に逆順でコピーして表示せよ。文字列操作関数は使わないこと。 数値-文字列変換 数字の文字・コピー" id="knock-28">
+<div class="problem-meta"><span class="problem-number">No. 28</span><span class="problem-group">数値-文字列変換</span></div>
+<h3>逆順コピー</h3><p>英字の文字列（最大19文字）を別の配列に逆順でコピーして表示せよ。文字列操作関数は使わないこと。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="28" type="checkbox"/><span>完了</span></label><a aria-label="No. 28へのリンク" href="#knock-28">#</a><a href="./answers.html#knock-28" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="数値-文字列変換" data-search="29 整数から文字列 0〜9999の整数を入力し、数字の文字の配列に変換して表示せよ。文字コードを利用すること。 数値-文字列変換 数字の文字・コピー" id="knock-29">
+<div class="problem-meta"><span class="problem-number">No. 29</span><span class="problem-group">数値-文字列変換</span></div>
+<h3>整数から文字列</h3><p>0〜9999の整数を入力し、数字の文字の配列に変換して表示せよ。文字コードを利用すること。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="29" type="checkbox"/><span>完了</span></label><a aria-label="No. 29へのリンク" href="#knock-29">#</a><a href="./answers.html#knock-29" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="30 strlen 英字の文字列を入力し、`strlen` を使って文字数を表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-30">
+<div class="problem-meta"><span class="problem-number">No. 30</span><span class="problem-group">文字列操作関数</span></div>
+<h3>strlen</h3><p>英字の文字列を入力し、<code>strlen</code> を使って文字数を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="30" type="checkbox"/><span>完了</span></label><a aria-label="No. 30へのリンク" href="#knock-30">#</a><a href="./answers.html#knock-30" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="31 最後の文字 空でない英字の文字列を入力し、`strlen` を使って最後の文字を表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-31">
+<div class="problem-meta"><span class="problem-number">No. 31</span><span class="problem-group">文字列操作関数</span></div>
+<h3>最後の文字</h3><p>空でない英字の文字列を入力し、<code>strlen</code> を使って最後の文字を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="31" type="checkbox"/><span>完了</span></label><a aria-label="No. 31へのリンク" href="#knock-31">#</a><a href="./answers.html#knock-31" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="32 中央の文字 奇数文字の英字の文字列を入力し、`strlen` を使って中央の1文字を表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-32">
+<div class="problem-meta"><span class="problem-number">No. 32</span><span class="problem-group">文字列操作関数</span></div>
+<h3>中央の文字</h3><p>奇数文字の英字の文字列を入力し、<code>strlen</code> を使って中央の1文字を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="32" type="checkbox"/><span>完了</span></label><a aria-label="No. 32へのリンク" href="#knock-32">#</a><a href="./answers.html#knock-32" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="33 長い文字列 2つの英字の文字列を入力し、文字数が多い方を表示せよ。同じ長さなら両方表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-33">
+<div class="problem-meta"><span class="problem-number">No. 33</span><span class="problem-group">文字列操作関数</span></div>
+<h3>長い文字列</h3><p>2つの英字の文字列を入力し、文字数が多い方を表示せよ。同じ長さなら両方表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="33" type="checkbox"/><span>完了</span></label><a aria-label="No. 33へのリンク" href="#knock-33">#</a><a href="./answers.html#knock-33" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="34 逆順表示 英字の文字列を入力し、`strlen` を利用して逆順に表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-34">
+<div class="problem-meta"><span class="problem-number">No. 34</span><span class="problem-group">文字列操作関数</span></div>
+<h3>逆順表示</h3><p>英字の文字列を入力し、<code>strlen</code> を利用して逆順に表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="34" type="checkbox"/><span>完了</span></label><a aria-label="No. 34へのリンク" href="#knock-34">#</a><a href="./answers.html#knock-34" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="35 strcpy 英字の文字列を入力し、`strcpy` を使って別の配列にコピーして表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-35">
+<div class="problem-meta"><span class="problem-number">No. 35</span><span class="problem-group">文字列操作関数</span></div>
+<h3>strcpy</h3><p>英字の文字列を入力し、<code>strcpy</code> を使って別の配列にコピーして表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="35" type="checkbox"/><span>完了</span></label><a aria-label="No. 35へのリンク" href="#knock-35">#</a><a href="./answers.html#knock-35" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="36 先頭3文字 3文字以上の英字の文字列を入力し、`strncpy` で先頭3文字を別の配列にコピーして終端文字を付け、表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-36">
+<div class="problem-meta"><span class="problem-number">No. 36</span><span class="problem-group">文字列操作関数</span></div>
+<h3>先頭3文字</h3><p>3文字以上の英字の文字列を入力し、<code>strncpy</code> で先頭3文字を別の配列にコピーして終端文字を付け、表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="36" type="checkbox"/><span>完了</span></label><a aria-label="No. 36へのリンク" href="#knock-36">#</a><a href="./answers.html#knock-36" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="37 strcat 2つの英字の文字列を入力し、`strcat` で結合して表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-37">
+<div class="problem-meta"><span class="problem-number">No. 37</span><span class="problem-group">文字列操作関数</span></div>
+<h3>strcat</h3><p>2つの英字の文字列を入力し、<code>strcat</code> で結合して表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="37" type="checkbox"/><span>完了</span></label><a aria-label="No. 37へのリンク" href="#knock-37">#</a><a href="./answers.html#knock-37" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="38 フルネーム 名字と名前を英字で入力し、`strcpy` と `strcat` で名字・空白・名前の順に結合せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-38">
+<div class="problem-meta"><span class="problem-number">No. 38</span><span class="problem-group">文字列操作関数</span></div>
+<h3>フルネーム</h3><p>名字と名前を英字で入力し、<code>strcpy</code> と <code>strcat</code> で名字・空白・名前の順に結合せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="38" type="checkbox"/><span>完了</span></label><a aria-label="No. 38へのリンク" href="#knock-38">#</a><a href="./answers.html#knock-38" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="39 strncat 2つの英字の文字列を入力し、1つ目に2つ目の先頭最大3文字を `strncat` で追加せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-39">
+<div class="problem-meta"><span class="problem-number">No. 39</span><span class="problem-group">文字列操作関数</span></div>
+<h3>strncat</h3><p>2つの英字の文字列を入力し、1つ目に2つ目の先頭最大3文字を <code>strncat</code> で追加せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="39" type="checkbox"/><span>完了</span></label><a aria-label="No. 39へのリンク" href="#knock-39">#</a><a href="./answers.html#knock-39" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="40 strcmp 2つの英字の文字列を入力し、`strcmp` で一致するか判定せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-40">
+<div class="problem-meta"><span class="problem-number">No. 40</span><span class="problem-group">文字列操作関数</span></div>
+<h3>strcmp</h3><p>2つの英字の文字列を入力し、<code>strcmp</code> で一致するか判定せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="40" type="checkbox"/><span>完了</span></label><a aria-label="No. 40へのリンク" href="#knock-40">#</a><a href="./answers.html#knock-40" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="41 辞書順比較 2つの小文字の文字列を入力し、`strcmp` で辞書順が先の方を表示せよ。同じならsameと表示せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-41">
+<div class="problem-meta"><span class="problem-number">No. 41</span><span class="problem-group">文字列操作関数</span></div>
+<h3>辞書順比較</h3><p>2つの小文字の文字列を入力し、<code>strcmp</code> で辞書順が先の方を表示せよ。同じならsameと表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="41" type="checkbox"/><span>完了</span></label><a aria-label="No. 41へのリンク" href="#knock-41">#</a><a href="./answers.html#knock-41" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="42 先頭3文字の判定 英字の文字列を入力し、`strncmp` を使って先頭がabcか判定せよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-42">
+<div class="problem-meta"><span class="problem-number">No. 42</span><span class="problem-group">文字列操作関数</span></div>
+<h3>先頭3文字の判定</h3><p>英字の文字列を入力し、<code>strncmp</code> を使って先頭がabcか判定せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="42" type="checkbox"/><span>完了</span></label><a aria-label="No. 42へのリンク" href="#knock-42">#</a><a href="./answers.html#knock-42" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="43 短い順に結合 2つの英字の文字列を短い順に結合して別の配列に保存せよ。同じ長さなら入力順とする。文字列操作関数を使うこと。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-43">
+<div class="problem-meta"><span class="problem-number">No. 43</span><span class="problem-group">文字列操作関数</span></div>
+<h3>短い順に結合</h3><p>2つの英字の文字列を短い順に結合して別の配列に保存せよ。同じ長さなら入力順とする。文字列操作関数を使うこと。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="43" type="checkbox"/><span>完了</span></label><a aria-label="No. 43へのリンク" href="#knock-43">#</a><a href="./answers.html#knock-43" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="文字列操作関数" data-search="44 名前の検索 5人の英字名を配列に入力し、検索名と一致する人数を `strcmp` で数えよ。 文字列操作関数 strlen / strcpy / strcat / strcmp" id="knock-44">
+<div class="problem-meta"><span class="problem-number">No. 44</span><span class="problem-group">文字列操作関数</span></div>
+<h3>名前の検索</h3><p>5人の英字名を配列に入力し、検索名と一致する人数を <code>strcmp</code> で数えよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="44" type="checkbox"/><span>完了</span></label><a aria-label="No. 44へのリンク" href="#knock-44">#</a><a href="./answers.html#knock-44" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数のスコープ" data-search="45 ローカル変数 mainと別関数でそれぞれローカル変数xを宣言し、mainでは10、別関数では20を表示せよ。 変数のスコープ ローカル・グローバル" id="knock-45">
+<div class="problem-meta"><span class="problem-number">No. 45</span><span class="problem-group">変数のスコープ</span></div>
+<h3>ローカル変数</h3><p>mainと別関数でそれぞれローカル変数xを宣言し、mainでは10、別関数では20を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="45" type="checkbox"/><span>完了</span></label><a aria-label="No. 45へのリンク" href="#knock-45">#</a><a href="./answers.html#knock-45" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数のスコープ" data-search="46 変数のスコープ mainでxを10に初期化し、if文の中（条件は常に成立するものとする）で別のxを20に初期化せよ。if文の中と外でxを表示せよ。 変数のスコープ ローカル・グローバル" id="knock-46">
+<div class="problem-meta"><span class="problem-number">No. 46</span><span class="problem-group">変数のスコープ</span></div>
+<h3>変数のスコープ</h3><p>mainでxを10に初期化し、if文の中（条件は常に成立するものとする）で別のxを20に初期化せよ。if文の中と外でxを表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="46" type="checkbox"/><span>完了</span></label><a aria-label="No. 46へのリンク" href="#knock-46">#</a><a href="./answers.html#knock-46" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数のスコープ" data-search="47 繰り返し回数 for文で1〜10を表示し、終了後にfor文で使った変数を利用して繰り返し回数10を表示せよ。 変数のスコープ ローカル・グローバル" id="knock-47">
+<div class="problem-meta"><span class="problem-number">No. 47</span><span class="problem-group">変数のスコープ</span></div>
+<h3>繰り返し回数</h3><p>for文で1〜10を表示し、終了後にfor文で使った変数を利用して繰り返し回数10を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="47" type="checkbox"/><span>完了</span></label><a aria-label="No. 47へのリンク" href="#knock-47">#</a><a href="./answers.html#knock-47" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数のスコープ" data-search="48 戻り値で受け渡す 整数を3倍して返すtriple関数を作り、mainで入力した整数の3倍を表示せよ。グローバル変数は使わないこと。 変数のスコープ ローカル・グローバル" id="knock-48">
+<div class="problem-meta"><span class="problem-number">No. 48</span><span class="problem-group">変数のスコープ</span></div>
+<h3>戻り値で受け渡す</h3><p>整数を3倍して返すtriple関数を作り、mainで入力した整数の3倍を表示せよ。グローバル変数は使わないこと。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="48" type="checkbox"/><span>完了</span></label><a aria-label="No. 48へのリンク" href="#knock-48">#</a><a href="./answers.html#knock-48" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数のスコープ" data-search="49 グローバル変数 グローバル変数scoreを0で初期化し、add関数を3回呼び出して毎回10加算し、mainで最終値を表示せよ。 変数のスコープ ローカル・グローバル" id="knock-49">
+<div class="problem-meta"><span class="problem-number">No. 49</span><span class="problem-group">変数のスコープ</span></div>
+<h3>グローバル変数</h3><p>グローバル変数scoreを0で初期化し、add関数を3回呼び出して毎回10加算し、mainで最終値を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="49" type="checkbox"/><span>完了</span></label><a aria-label="No. 49へのリンク" href="#knock-49">#</a><a href="./answers.html#knock-49" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数のスコープ" data-search="50 グローバル変数の合計 グローバル変数x,yに整数を入力し、add関数で合計をグローバル変数zに保存せよ。 変数のスコープ ローカル・グローバル" id="knock-50">
+<div class="problem-meta"><span class="problem-number">No. 50</span><span class="problem-group">変数のスコープ</span></div>
+<h3>グローバル変数の合計</h3><p>グローバル変数x,yに整数を入力し、add関数で合計をグローバル変数zに保存せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="50" type="checkbox"/><span>完了</span></label><a aria-label="No. 50へのリンク" href="#knock-50">#</a><a href="./answers.html#knock-50" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数のスコープ" data-search="51 1からnの合計 グローバル変数nに1〜100を入力し、goukei関数で1〜nの合計をグローバル変数sumに保存せよ。 変数のスコープ ローカル・グローバル" id="knock-51">
+<div class="problem-meta"><span class="problem-number">No. 51</span><span class="problem-group">変数のスコープ</span></div>
+<h3>1からnの合計</h3><p>グローバル変数nに1〜100を入力し、goukei関数で1〜nの合計をグローバル変数sumに保存せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="51" type="checkbox"/><span>完了</span></label><a aria-label="No. 51へのリンク" href="#knock-51">#</a><a href="./answers.html#knock-51" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数のスコープ" data-search="52 同名の変数 グローバル変数xを100、mainのローカル変数xを10とし、別関数とmainでそれぞれのxを表示せよ。 変数のスコープ ローカル・グローバル" id="knock-52">
+<div class="problem-meta"><span class="problem-number">No. 52</span><span class="problem-group">変数のスコープ</span></div>
+<h3>同名の変数</h3><p>グローバル変数xを100、mainのローカル変数xを10とし、別関数とmainでそれぞれのxを表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="52" type="checkbox"/><span>完了</span></label><a aria-label="No. 52へのリンク" href="#knock-52">#</a><a href="./answers.html#knock-52" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数の寿命" data-search="53 ローカル変数の寿命 関数内で通常のローカル変数countを0に初期化し、1加えて表示する関数を3回呼び出せ。 変数の寿命 static・戻り値" id="knock-53">
+<div class="problem-meta"><span class="problem-number">No. 53</span><span class="problem-group">変数の寿命</span></div>
+<h3>ローカル変数の寿命</h3><p>関数内で通常のローカル変数countを0に初期化し、1加えて表示する関数を3回呼び出せ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="53" type="checkbox"/><span>完了</span></label><a aria-label="No. 53へのリンク" href="#knock-53">#</a><a href="./answers.html#knock-53" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数の寿命" data-search="54 HPの更新 HP100をdamage関数内で20減らし、戻り値を使ってmainのHPを80にせよ。グローバル変数は使わないこと。 変数の寿命 static・戻り値" id="knock-54">
+<div class="problem-meta"><span class="problem-number">No. 54</span><span class="problem-group">変数の寿命</span></div>
+<h3>HPの更新</h3><p>HP100をdamage関数内で20減らし、戻り値を使ってmainのHPを80にせよ。グローバル変数は使わないこと。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="54" type="checkbox"/><span>完了</span></label><a aria-label="No. 54へのリンク" href="#knock-54">#</a><a href="./answers.html#knock-54" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数の寿命" data-search="55 static変数と回数 staticなローカル変数countを使い、関数を呼ぶたびに1、2、3と表示せよ。 変数の寿命 static・戻り値" id="knock-55">
+<div class="problem-meta"><span class="problem-number">No. 55</span><span class="problem-group">変数の寿命</span></div>
+<h3>static変数と回数</h3><p>staticなローカル変数countを使い、関数を呼ぶたびに1、2、3と表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="55" type="checkbox"/><span>完了</span></label><a aria-label="No. 55へのリンク" href="#knock-55">#</a><a href="./answers.html#knock-55" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数の寿命" data-search="56 整理券 `ticket()` を5回呼び出し、static変数で整理券番号1〜5を発行せよ。 変数の寿命 static・戻り値" id="knock-56">
+<div class="problem-meta"><span class="problem-number">No. 56</span><span class="problem-group">変数の寿命</span></div>
+<h3>整理券</h3><p><code>ticket()</code> を5回呼び出し、static変数で整理券番号1〜5を発行せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="56" type="checkbox"/><span>完了</span></label><a aria-label="No. 56へのリンク" href="#knock-56">#</a><a href="./answers.html#knock-56" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数の寿命" data-search="57 これまでの合計 整数を受け取る関数を作成し、static変数でこれまでの合計を保存して呼び出すたびに表示せよ。5回入力すること。 変数の寿命 static・戻り値" id="knock-57">
+<div class="problem-meta"><span class="problem-number">No. 57</span><span class="problem-group">変数の寿命</span></div>
+<h3>これまでの合計</h3><p>整数を受け取る関数を作成し、static変数でこれまでの合計を保存して呼び出すたびに表示せよ。5回入力すること。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="57" type="checkbox"/><span>完了</span></label><a aria-label="No. 57へのリンク" href="#knock-57">#</a><a href="./answers.html#knock-57" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数の寿命" data-search="58 関数ごとの回数 attack関数とmagic関数を作り、それぞれstatic変数で独立した呼び出し回数を表示せよ。交互に3回ずつ呼び出すこと。 変数の寿命 static・戻り値" id="knock-58">
+<div class="problem-meta"><span class="problem-number">No. 58</span><span class="problem-group">変数の寿命</span></div>
+<h3>関数ごとの回数</h3><p>attack関数とmagic関数を作り、それぞれstatic変数で独立した呼び出し回数を表示せよ。交互に3回ずつ呼び出すこと。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="58" type="checkbox"/><span>完了</span></label><a aria-label="No. 58へのリンク" href="#knock-58">#</a><a href="./answers.html#knock-58" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="変数の寿命" data-search="59 自動販売機 1本150円のジュースを10回購入する処理を関数化し、static変数で販売本数と売上を表示せよ。5本ごとに在庫確認を表示せよ。 変数の寿命 static・戻り値" id="knock-59">
+<div class="problem-meta"><span class="problem-number">No. 59</span><span class="problem-group">変数の寿命</span></div>
+<h3>自動販売機</h3><p>1本150円のジュースを10回購入する処理を関数化し、static変数で販売本数と売上を表示せよ。5本ごとに在庫確認を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="59" type="checkbox"/><span>完了</span></label><a aria-label="No. 59へのリンク" href="#knock-59">#</a><a href="./answers.html#knock-59" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="do-while" data-search="60 入力制限 do-while文を使い、1〜100の整数が入力されるまで再入力を求めよ。 do-while 入力制限・総合演習" id="knock-60">
+<div class="problem-meta"><span class="problem-number">No. 60</span><span class="problem-group">do-while</span></div>
+<h3>入力制限</h3><p>do-while文を使い、1〜100の整数が入力されるまで再入力を求めよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="60" type="checkbox"/><span>完了</span></label><a aria-label="No. 60へのリンク" href="#knock-60">#</a><a href="./answers.html#knock-60" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="do-while" data-search="61 パスワード do-while文とstrcmpを使い、英数字のパスワードabc123が入力されるまで再入力を求めよ。 do-while 入力制限・総合演習" id="knock-61">
+<div class="problem-meta"><span class="problem-number">No. 61</span><span class="problem-group">do-while</span></div>
+<h3>パスワード</h3><p>do-while文とstrcmpを使い、英数字のパスワードabc123が入力されるまで再入力を求めよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="61" type="checkbox"/><span>完了</span></label><a aria-label="No. 61へのリンク" href="#knock-61">#</a><a href="./answers.html#knock-61" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="do-while" data-search="62 メニュー do-while文を使い、1でHello、2でHelpを表示し、0で終了するメニューを作成せよ。 do-while 入力制限・総合演習" id="knock-62">
+<div class="problem-meta"><span class="problem-number">No. 62</span><span class="problem-group">do-while</span></div>
+<h3>メニュー</h3><p>do-while文を使い、1でHello、2でHelpを表示し、0で終了するメニューを作成せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="62" type="checkbox"/><span>完了</span></label><a aria-label="No. 62へのリンク" href="#knock-62">#</a><a href="./answers.html#knock-62" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="do-while" data-search="63 合計と入力回数 do-while文で正の整数を入力し、毎回継続するか（1/0）を確認し、終了時に合計と入力回数を表示せよ。 do-while 入力制限・総合演習" id="knock-63">
+<div class="problem-meta"><span class="problem-number">No. 63</span><span class="problem-group">do-while</span></div>
+<h3>合計と入力回数</h3><p>do-while文で正の整数を入力し、毎回継続するか（1/0）を確認し、終了時に合計と入力回数を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="63" type="checkbox"/><span>完了</span></label><a aria-label="No. 63へのリンク" href="#knock-63">#</a><a href="./answers.html#knock-63" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="do-while" data-search="64 買い物 do-while文で商品の正の整数価格を入力し、毎回現在の合計を表示せよ。継続確認1/0で終了し、購入点数と合計を表示せよ。 do-while 入力制限・総合演習" id="knock-64">
+<div class="problem-meta"><span class="problem-number">No. 64</span><span class="problem-group">do-while</span></div>
+<h3>買い物</h3><p>do-while文で商品の正の整数価格を入力し、毎回現在の合計を表示せよ。継続確認1/0で終了し、購入点数と合計を表示せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="64" type="checkbox"/><span>完了</span></label><a aria-label="No. 64へのリンク" href="#knock-64">#</a><a href="./answers.html#knock-64" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="do-while" data-search="65 割引会計 買い物の合計が1000円以上なら10%割引し、1円未満を切り捨てた支払額を表示せよ。do-while文を使うこと。 do-while 入力制限・総合演習" id="knock-65">
+<div class="problem-meta"><span class="problem-number">No. 65</span><span class="problem-group">do-while</span></div>
+<h3>割引会計</h3><p>買い物の合計が1000円以上なら10%割引し、1円未満を切り捨てた支払額を表示せよ。do-while文を使うこと。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="65" type="checkbox"/><span>完了</span></label><a aria-label="No. 65へのリンク" href="#knock-65">#</a><a href="./answers.html#knock-65" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="do-while" data-search="66 繰り返し計算 do-while文で2整数と演算子+または-を入力して計算し、継続確認1/0で繰り返せ。 do-while 入力制限・総合演習" id="knock-66">
+<div class="problem-meta"><span class="problem-number">No. 66</span><span class="problem-group">do-while</span></div>
+<h3>繰り返し計算</h3><p>do-while文で2整数と演算子+または-を入力して計算し、継続確認1/0で繰り返せ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="66" type="checkbox"/><span>完了</span></label><a aria-label="No. 66へのリンク" href="#knock-66">#</a><a href="./answers.html#knock-66" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="do-while" data-search="67 サイコロ do-while文でサイコロを振り、6が出るまで繰り返して回数を表示せよ。randとsrand(time(NULL))を使うこと。 do-while 入力制限・総合演習" id="knock-67">
+<div class="problem-meta"><span class="problem-number">No. 67</span><span class="problem-group">do-while</span></div>
+<h3>サイコロ</h3><p>do-while文でサイコロを振り、6が出るまで繰り返して回数を表示せよ。randとsrand(time(NULL))を使うこと。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="67" type="checkbox"/><span>完了</span></label><a aria-label="No. 67へのリンク" href="#knock-67">#</a><a href="./answers.html#knock-67" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="do-while" data-search="68 発券メニュー do-while文で1なら発券、0なら終了とし、ticket関数のstatic変数で整理券番号を管理せよ。 do-while 入力制限・総合演習" id="knock-68">
+<div class="problem-meta"><span class="problem-number">No. 68</span><span class="problem-group">do-while</span></div>
+<h3>発券メニュー</h3><p>do-while文で1なら発券、0なら終了とし、ticket関数のstatic変数で整理券番号を管理せよ。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="68" type="checkbox"/><span>完了</span></label><a aria-label="No. 68へのリンク" href="#knock-68">#</a><a href="./answers.html#knock-68" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+<article class="problem-card" data-group="do-while" data-search="69 ポイントカード do-while文で購入金額（正の整数）を入力し、100円につき1ポイントを付与せよ。関数内のstatic変数でこれまでの合計ポイントを保存し、毎回表示せよ。継続確認1/0で終了すること。 do-while 入力制限・総合演習" id="knock-69">
+<div class="problem-meta"><span class="problem-number">No. 69</span><span class="problem-group">do-while</span></div>
+<h3>ポイントカード</h3><p>do-while文で購入金額（正の整数）を入力し、100円につき1ポイントを付与せよ。関数内のstatic変数でこれまでの合計ポイントを保存し、毎回表示せよ。継続確認1/0で終了すること。</p>
+<div class="problem-actions"><label class="check-label"><input data-check="69" type="checkbox"/><span>完了</span></label><a aria-label="No. 69へのリンク" href="#knock-69">#</a><a href="./answers.html#knock-69" style="width:auto;padding:0 8px">解答</a></div>
+</article>
+</div>
+<p class="empty-state" hidden="" id="empty-state">条件に合う問題がありません。</p>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<span>基礎プロ 後期100本ノック</span>
+<span>C / KAMIYAMA MARUGOTO KOSEN STYLE</span>
+</footer>
+<script src="./app.js"></script>
 </body>
 </html>

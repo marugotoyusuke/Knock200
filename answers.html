@@ -1,0 +1,848 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>基礎プロ 後期100本ノック 解答例</title><link rel="stylesheet" href="./styles.css"></head><body><header class="site-header"><a class="brand" href="./index.html"><span class="brand-mark"></span>KAMIYAMA MARUGOTO KOSEN</a><nav class="top-nav"><a href="./index.html">問題一覧</a><a href="#answers">解答一覧</a></nav></header><main><section class="problem-area" id="answers"><div class="section-heading"><p>SECOND SEMESTER / ANSWERS</p><h2>後期100本ノック 解答例</h2></div><p>全70問の解答例です。まずは自分で考えてから確認しましょう。解答は一例です。</p><div class="answer-grid"><article class="answer-card" id="knock-00"><div class="problem-meta"><span class="problem-number">No. 00</span><span class="problem-group">n進数</span></div><h3>2進数の表記</h3><p><code>0b1010</code> を使って整数を初期化し、10進数で表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n = 0b1010;
+    printf(&quot;%d\n&quot;, n);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-00">問題へ</a><a href="#knock-00">#</a></div></article>
+<article class="answer-card" id="knock-01"><div class="problem-meta"><span class="problem-number">No. 01</span><span class="problem-group">n進数</span></div><h3>16進数の表記</h3><p><code>0x3F</code> を使って整数を初期化し、10進数で表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n = 0x3F;
+    printf(&quot;%d\n&quot;, n);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-01">問題へ</a><a href="#knock-01">#</a></div></article>
+<article class="answer-card" id="knock-02"><div class="problem-meta"><span class="problem-number">No. 02</span><span class="problem-group">n進数</span></div><h3>16進数表示</h3><p>0〜255の整数を入力し、<code>%x</code> を使って16進数で表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    unsigned int n;
+    scanf(&quot;%u&quot;, &amp;n);
+    printf(&quot;%x\n&quot;, n);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-02">問題へ</a><a href="#knock-02">#</a></div></article>
+<article class="answer-card" id="knock-03"><div class="problem-meta"><span class="problem-number">No. 03</span><span class="problem-group">n進数</span></div><h3>16進数入力</h3><p>2桁以内の16進数を <code>%x</code> を使って入力し、10進数で表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    unsigned int n;
+    scanf(&quot;%x&quot;, &amp;n);
+    printf(&quot;%u\n&quot;, n);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-03">問題へ</a><a href="#knock-03">#</a></div></article>
+<article class="answer-card" id="knock-04"><div class="problem-meta"><span class="problem-number">No. 04</span><span class="problem-group">n進数</span></div><h3>4桁の2進数</h3><p>4桁の2進数を文字列として入力し、10進数に変換せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[5];
+    int v = 0;
+    scanf(&quot;%4s&quot;, s);
+    for (int i = 0; i &lt; 4; i++)
+        v = v * 2 + s[i] - &#x27;0&#x27;;
+    printf(&quot;%d\n&quot;, v);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-04">問題へ</a><a href="#knock-04">#</a></div></article>
+<article class="answer-card" id="knock-05"><div class="problem-meta"><span class="problem-number">No. 05</span><span class="problem-group">n進数</span></div><h3>8桁の2進数</h3><p>8桁の2進数を文字列として入力し、10進数に変換せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[9];
+    int v = 0;
+    scanf(&quot;%8s&quot;, s);
+    for (int i = 0; i &lt; 8; i++)
+        v = v * 2 + s[i] - &#x27;0&#x27;;
+    printf(&quot;%d\n&quot;, v);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-05">問題へ</a><a href="#knock-05">#</a></div></article>
+<article class="answer-card" id="knock-06"><div class="problem-meta"><span class="problem-number">No. 06</span><span class="problem-group">n進数</span></div><h3>10進数から2進数</h3><p>0〜255の整数を入力し、先頭の0も含めて8桁の2進数で表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n;
+    scanf(&quot;%d&quot;, &amp;n);
+    for (int i = 128; i &gt; 0; i /= 2)
+        printf(&quot;%d&quot;, (int)(n / i % 2));
+    printf(&quot;\n&quot;);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-06">問題へ</a><a href="#knock-06">#</a></div></article>
+<article class="answer-card" id="knock-07"><div class="problem-meta"><span class="problem-number">No. 07</span><span class="problem-group">n進数</span></div><h3>2進数から16進数</h3><p>4桁の2進数を文字列として入力し、16進数1桁で表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[5];
+    unsigned int v = 0;
+    scanf(&quot;%4s&quot;, s);
+    for (int i = 0; i &lt; 4; i++)
+        v = v * 2 + s[i] - &#x27;0&#x27;;
+    printf(&quot;%x\n&quot;, v);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-07">問題へ</a><a href="#knock-07">#</a></div></article>
+<article class="answer-card" id="knock-08"><div class="problem-meta"><span class="problem-number">No. 08</span><span class="problem-group">n進数</span></div><h3>16進数から2進数</h3><p>2桁の16進数を入力し、8桁の2進数で表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    unsigned int n;
+    scanf(&quot;%x&quot;, &amp;n);
+    for (int i = 128; i &gt; 0; i /= 2)
+        printf(&quot;%d&quot;, (int)(n / i % 2));
+    printf(&quot;\n&quot;);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-08">問題へ</a><a href="#knock-08">#</a></div></article>
+<article class="answer-card" id="knock-09"><div class="problem-meta"><span class="problem-number">No. 09</span><span class="problem-group">n進数</span></div><h3>binary_str関数</h3><p>0〜255の整数を受け取り、8桁の2進数を表示する <code>binary_str</code> 関数を作成し、mainから呼び出せ。</p><pre><code>#include &lt;stdio.h&gt;
+
+void binary_str(int n)
+{
+    for (int i = 128; i &gt; 0; i /= 2)
+        printf(&quot;%d&quot;, (int)(n / i % 2));
+    printf(&quot;\n&quot;);
+}
+
+int main(void)
+{
+    int n;
+    scanf(&quot;%d&quot;, &amp;n);
+    binary_str(n);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-09">問題へ</a><a href="#knock-09">#</a></div></article>
+<article class="answer-card" id="knock-10"><div class="problem-meta"><span class="problem-number">No. 10</span><span class="problem-group">文字コード</span></div><h3>文字コード表示</h3><p>英数字1文字を入力し、ASCIIコードを10進数と16進数で表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char c;
+    scanf(&quot; %c&quot;, &amp;c);
+    printf(&quot;%d %x\n&quot;, c, (unsigned int)c);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-10">問題へ</a><a href="#knock-10">#</a></div></article>
+<article class="answer-card" id="knock-11"><div class="problem-meta"><span class="problem-number">No. 11</span><span class="problem-group">文字コード</span></div><h3>コードから文字</h3><p>32〜126の整数を入力し、対応するASCII文字を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n;
+    scanf(&quot;%d&quot;, &amp;n);
+    printf(&quot;%c\n&quot;, n);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-11">問題へ</a><a href="#knock-11">#</a></div></article>
+<article class="answer-card" id="knock-12"><div class="problem-meta"><span class="problem-number">No. 12</span><span class="problem-group">文字コード</span></div><h3>小文字一覧</h3><p>文字コードを利用して a〜z を順番に表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    for (int c = &#x27;a&#x27;; c &lt;= &#x27;z&#x27;; c++)
+        printf(&quot;%c\n&quot;, c);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-12">問題へ</a><a href="#knock-12">#</a></div></article>
+<article class="answer-card" id="knock-13"><div class="problem-meta"><span class="problem-number">No. 13</span><span class="problem-group">文字コード</span></div><h3>大文字一覧</h3><p>A〜Z と各文字のASCIIコードを10進数で表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    for (int c = &#x27;A&#x27;; c &lt;= &#x27;Z&#x27;; c++)
+        printf(&quot;%c %d\n&quot;, c, c);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-13">問題へ</a><a href="#knock-13">#</a></div></article>
+<article class="answer-card" id="knock-14"><div class="problem-meta"><span class="problem-number">No. 14</span><span class="problem-group">文字コード</span></div><h3>大文字から小文字</h3><p>大文字1文字を入力し、文字コードの差を利用して小文字に変換せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char c;
+    scanf(&quot; %c&quot;, &amp;c);
+    printf(&quot;%c\n&quot;, c - &#x27;A&#x27; + &#x27;a&#x27;);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-14">問題へ</a><a href="#knock-14">#</a></div></article>
+<article class="answer-card" id="knock-15"><div class="problem-meta"><span class="problem-number">No. 15</span><span class="problem-group">文字コード</span></div><h3>小文字から大文字</h3><p>小文字1文字を入力し、大文字に変換せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char c;
+    scanf(&quot; %c&quot;, &amp;c);
+    printf(&quot;%c\n&quot;, c - &#x27;a&#x27; + &#x27;A&#x27;);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-15">問題へ</a><a href="#knock-15">#</a></div></article>
+<article class="answer-card" id="knock-16"><div class="problem-meta"><span class="problem-number">No. 16</span><span class="problem-group">文字コード</span></div><h3>文字の種類</h3><p>英数字1文字を入力し、大文字・小文字・数字のいずれかを判定せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char c;
+    scanf(&quot; %c&quot;, &amp;c);
+    if (c &gt;= &#x27;A&#x27; &amp;&amp; c &lt;= &#x27;Z&#x27;) printf(&quot;大文字\n&quot;);
+    else if (c &gt;= &#x27;a&#x27; &amp;&amp; c &lt;= &#x27;z&#x27;) printf(&quot;小文字\n&quot;);
+    else printf(&quot;数字\n&quot;);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-16">問題へ</a><a href="#knock-16">#</a></div></article>
+<article class="answer-card" id="knock-17"><div class="problem-meta"><span class="problem-number">No. 17</span><span class="problem-group">文字コード</span></div><h3>文字列のコード</h3><p>英字の文字列（最大19文字）を入力し、各文字とASCIIコードを表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[20];
+    scanf(&quot;%19s&quot;, s);
+    for (int i = 0; s[i] != &#x27;\0&#x27;; i++)
+        printf(&quot;%c %d\n&quot;, s[i], s[i]);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-17">問題へ</a><a href="#knock-17">#</a></div></article>
+<article class="answer-card" id="knock-18"><div class="problem-meta"><span class="problem-number">No. 18</span><span class="problem-group">文字コード</span></div><h3>シーザー暗号</h3><p>小文字1文字と16進数の鍵（16進数で00〜19）を入力し、鍵の分だけ文字をずらせ。zの次はaとする。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char c;
+    unsigned int k;
+    scanf(&quot; %c %x&quot;, &amp;c, &amp;k);
+    printf(&quot;%c\n&quot;, (int)((c - &#x27;a&#x27; + k) % 26 + &#x27;a&#x27;));
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-18">問題へ</a><a href="#knock-18">#</a></div></article>
+<article class="answer-card" id="knock-19"><div class="problem-meta"><span class="problem-number">No. 19</span><span class="problem-group">文字コード</span></div><h3>文字列の暗号化</h3><p>小文字のみの文字列（最大19文字）と鍵（0〜25の整数）を入力し、各文字をシーザー暗号で変換せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[20];
+    int k;
+    scanf(&quot;%19s%d&quot;, s, &amp;k);
+    for (int i = 0; s[i] != &#x27;\0&#x27;; i++)
+        s[i] = (s[i] - &#x27;a&#x27; + k) % 26 + &#x27;a&#x27;;
+    printf(&quot;%s\n&quot;, s);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-19">問題へ</a><a href="#knock-19">#</a></div></article>
+<article class="answer-card" id="knock-20"><div class="problem-meta"><span class="problem-number">No. 20</span><span class="problem-group">数値-文字列変換</span></div><h3>数値のコピー</h3><p>整数を変数xに入力し、yに代入してyを表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int x, y;
+    scanf(&quot;%d&quot;, &amp;x);
+    y = x;
+    printf(&quot;%d\n&quot;, y);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-20">問題へ</a><a href="#knock-20">#</a></div></article>
+<article class="answer-card" id="knock-21"><div class="problem-meta"><span class="problem-number">No. 21</span><span class="problem-group">数値-文字列変換</span></div><h3>数字の文字から整数</h3><p>数字1文字を入力し、<code>'0'</code> を利用して整数に変換し、その2倍を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char c;
+    scanf(&quot; %c&quot;, &amp;c);
+    int n = c - &#x27;0&#x27;;
+    printf(&quot;%d\n&quot;, n * 2);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-21">問題へ</a><a href="#knock-21">#</a></div></article>
+<article class="answer-card" id="knock-22"><div class="problem-meta"><span class="problem-number">No. 22</span><span class="problem-group">数値-文字列変換</span></div><h3>整数から数字の文字</h3><p>0〜9の整数を入力し、対応する数字の文字に変換して <code>%c</code> で表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n;
+    scanf(&quot;%d&quot;, &amp;n);
+    printf(&quot;%c\n&quot;, n + &#x27;0&#x27;);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-22">問題へ</a><a href="#knock-22">#</a></div></article>
+<article class="answer-card" id="knock-23"><div class="problem-meta"><span class="problem-number">No. 23</span><span class="problem-group">数値-文字列変換</span></div><h3>2桁の数値変換</h3><p>数字2文字の文字列を入力し、整数に変換して1を加えた値を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[3];
+    scanf(&quot;%2s&quot;, s);
+    int n = (s[0] - &#x27;0&#x27;) * 10 + s[1] - &#x27;0&#x27;;
+    printf(&quot;%d\n&quot;, n + 1);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-23">問題へ</a><a href="#knock-23">#</a></div></article>
+<article class="answer-card" id="knock-24"><div class="problem-meta"><span class="problem-number">No. 24</span><span class="problem-group">数値-文字列変換</span></div><h3>数字の文字列の数値変換</h3><p>1〜6桁の数字の文字列を入力し、繰り返し処理で整数に変換せよ。文字コードを利用すること。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[7];
+    int n = 0;
+    scanf(&quot;%6s&quot;, s);
+    for (int i = 0; s[i] != &#x27;\0&#x27;; i++)
+        n = n * 10 + s[i] - &#x27;0&#x27;;
+    printf(&quot;%d\n&quot;, n);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-24">問題へ</a><a href="#knock-24">#</a></div></article>
+<article class="answer-card" id="knock-25"><div class="problem-meta"><span class="problem-number">No. 25</span><span class="problem-group">数値-文字列変換</span></div><h3>数字の合計</h3><p>1〜19桁の数字の文字列を入力し、各桁の数字の合計を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[20];
+    int sum = 0;
+    scanf(&quot;%19s&quot;, s);
+    for (int i = 0; s[i] != &#x27;\0&#x27;; i++)
+        sum += s[i] - &#x27;0&#x27;;
+    printf(&quot;%d\n&quot;, sum);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-25">問題へ</a><a href="#knock-25">#</a></div></article>
+<article class="answer-card" id="knock-26"><div class="problem-meta"><span class="problem-number">No. 26</span><span class="problem-group">数値-文字列変換</span></div><h3>文字列のコピー</h3><p>英字の文字列（最大19文字）を入力し、別の文字配列に1文字ずつコピーして表示せよ。文字列操作関数は使わないこと。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[20], t[20];
+    int i = 0;
+    scanf(&quot;%19s&quot;, s);
+    while (s[i] != &#x27;\0&#x27;) {
+        t[i] = s[i];
+        i++;
+    }
+    t[i] = &#x27;\0&#x27;;
+    printf(&quot;%s\n&quot;, t);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-26">問題へ</a><a href="#knock-26">#</a></div></article>
+<article class="answer-card" id="knock-27"><div class="problem-meta"><span class="problem-number">No. 27</span><span class="problem-group">数値-文字列変換</span></div><h3>文字列の長さ</h3><p>英字の文字列（最大19文字）の長さを終端文字まで数えて表示せよ。strlenは使わないこと。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[20];
+    int n = 0;
+    scanf(&quot;%19s&quot;, s);
+    while (s[n] != &#x27;\0&#x27;) n++;
+    printf(&quot;%d\n&quot;, n);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-27">問題へ</a><a href="#knock-27">#</a></div></article>
+<article class="answer-card" id="knock-28"><div class="problem-meta"><span class="problem-number">No. 28</span><span class="problem-group">数値-文字列変換</span></div><h3>逆順コピー</h3><p>英字の文字列（最大19文字）を別の配列に逆順でコピーして表示せよ。文字列操作関数は使わないこと。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    char s[20], t[20];
+    int n = 0;
+    scanf(&quot;%19s&quot;, s);
+    while (s[n] != &#x27;\0&#x27;) n++;
+    for (int i = 0; i &lt; n; i++) t[i] = s[n - 1 - i];
+    t[n] = &#x27;\0&#x27;;
+    printf(&quot;%s\n&quot;, t);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-28">問題へ</a><a href="#knock-28">#</a></div></article>
+<article class="answer-card" id="knock-29"><div class="problem-meta"><span class="problem-number">No. 29</span><span class="problem-group">数値-文字列変換</span></div><h3>整数から文字列</h3><p>0〜9999の整数を入力し、数字の文字の配列に変換して表示せよ。文字コードを利用すること。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n, d = 1, i = 0;
+    char s[5];
+    scanf(&quot;%d&quot;, &amp;n);
+    while (n / d &gt;= 10) d *= 10;
+    while (d &gt; 0) {
+        s[i++] = n / d % 10 + &#x27;0&#x27;;
+        d /= 10;
+    }
+    s[i] = &#x27;\0&#x27;;
+    printf(&quot;%s\n&quot;, s);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-29">問題へ</a><a href="#knock-29">#</a></div></article>
+<article class="answer-card" id="knock-30"><div class="problem-meta"><span class="problem-number">No. 30</span><span class="problem-group">文字列操作関数</span></div><h3>strlen</h3><p>英字の文字列を入力し、<code>strlen</code> を使って文字数を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[20];
+    scanf(&quot;%19s&quot;, s);
+    printf(&quot;%d\n&quot;, (int)strlen(s));
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-30">問題へ</a><a href="#knock-30">#</a></div></article>
+<article class="answer-card" id="knock-31"><div class="problem-meta"><span class="problem-number">No. 31</span><span class="problem-group">文字列操作関数</span></div><h3>最後の文字</h3><p>空でない英字の文字列を入力し、<code>strlen</code> を使って最後の文字を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[20];
+    scanf(&quot;%19s&quot;, s);
+    printf(&quot;%c\n&quot;, s[strlen(s)-1]);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-31">問題へ</a><a href="#knock-31">#</a></div></article>
+<article class="answer-card" id="knock-32"><div class="problem-meta"><span class="problem-number">No. 32</span><span class="problem-group">文字列操作関数</span></div><h3>中央の文字</h3><p>奇数文字の英字の文字列を入力し、<code>strlen</code> を使って中央の1文字を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[20];
+    scanf(&quot;%19s&quot;, s);
+    printf(&quot;%c\n&quot;, s[strlen(s)/2]);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-32">問題へ</a><a href="#knock-32">#</a></div></article>
+<article class="answer-card" id="knock-33"><div class="problem-meta"><span class="problem-number">No. 33</span><span class="problem-group">文字列操作関数</span></div><h3>長い文字列</h3><p>2つの英字の文字列を入力し、文字数が多い方を表示せよ。同じ長さなら両方表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[40], t[20];
+    scanf(&quot;%19s%19s&quot;, s, t);
+    if (strlen(s) &gt;= strlen(t)) printf(&quot;%s\n&quot;, s);
+    if (strlen(t) &gt;= strlen(s)) printf(&quot;%s\n&quot;, t);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-33">問題へ</a><a href="#knock-33">#</a></div></article>
+<article class="answer-card" id="knock-34"><div class="problem-meta"><span class="problem-number">No. 34</span><span class="problem-group">文字列操作関数</span></div><h3>逆順表示</h3><p>英字の文字列を入力し、<code>strlen</code> を利用して逆順に表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[20];
+    scanf(&quot;%19s&quot;, s);
+    for (int i = (int)strlen(s)-1; i &gt;= 0; i--) printf(&quot;%c&quot;, s[i]);
+    printf(&quot;\n&quot;);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-34">問題へ</a><a href="#knock-34">#</a></div></article>
+<article class="answer-card" id="knock-35"><div class="problem-meta"><span class="problem-number">No. 35</span><span class="problem-group">文字列操作関数</span></div><h3>strcpy</h3><p>英字の文字列を入力し、<code>strcpy</code> を使って別の配列にコピーして表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[20];
+    scanf(&quot;%19s&quot;, s);
+    char t[20];
+    strcpy(t,s);
+    printf(&quot;%s\n&quot;, t);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-35">問題へ</a><a href="#knock-35">#</a></div></article>
+<article class="answer-card" id="knock-36"><div class="problem-meta"><span class="problem-number">No. 36</span><span class="problem-group">文字列操作関数</span></div><h3>先頭3文字</h3><p>3文字以上の英字の文字列を入力し、<code>strncpy</code> で先頭3文字を別の配列にコピーして終端文字を付け、表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[20];
+    scanf(&quot;%19s&quot;, s);
+    char t[4];
+    strncpy(t,s,3);
+    t[3] = &#x27;\0&#x27;;
+    printf(&quot;%s\n&quot;, t);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-36">問題へ</a><a href="#knock-36">#</a></div></article>
+<article class="answer-card" id="knock-37"><div class="problem-meta"><span class="problem-number">No. 37</span><span class="problem-group">文字列操作関数</span></div><h3>strcat</h3><p>2つの英字の文字列を入力し、<code>strcat</code> で結合して表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[40], t[20];
+    scanf(&quot;%19s%19s&quot;, s, t);
+    strcat(s,t);
+    printf(&quot;%s\n&quot;, s);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-37">問題へ</a><a href="#knock-37">#</a></div></article>
+<article class="answer-card" id="knock-38"><div class="problem-meta"><span class="problem-number">No. 38</span><span class="problem-group">文字列操作関数</span></div><h3>フルネーム</h3><p>名字と名前を英字で入力し、<code>strcpy</code> と <code>strcat</code> で名字・空白・名前の順に結合せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[40], t[20];
+    scanf(&quot;%19s%19s&quot;, s, t);
+    char name[40];
+    strcpy(name,s);
+    strcat(name,&quot; &quot;);
+    strcat(name,t);
+    printf(&quot;%s\n&quot;, name);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-38">問題へ</a><a href="#knock-38">#</a></div></article>
+<article class="answer-card" id="knock-39"><div class="problem-meta"><span class="problem-number">No. 39</span><span class="problem-group">文字列操作関数</span></div><h3>strncat</h3><p>2つの英字の文字列を入力し、1つ目に2つ目の先頭最大3文字を <code>strncat</code> で追加せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[40], t[20];
+    scanf(&quot;%19s%19s&quot;, s, t);
+    strncat(s,t,3);
+    printf(&quot;%s\n&quot;, s);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-39">問題へ</a><a href="#knock-39">#</a></div></article>
+<article class="answer-card" id="knock-40"><div class="problem-meta"><span class="problem-number">No. 40</span><span class="problem-group">文字列操作関数</span></div><h3>strcmp</h3><p>2つの英字の文字列を入力し、<code>strcmp</code> で一致するか判定せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[40], t[20];
+    scanf(&quot;%19s%19s&quot;, s, t);
+    if (strcmp(s,t)==0) printf(&quot;same\n&quot;);
+    else printf(&quot;different\n&quot;);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-40">問題へ</a><a href="#knock-40">#</a></div></article>
+<article class="answer-card" id="knock-41"><div class="problem-meta"><span class="problem-number">No. 41</span><span class="problem-group">文字列操作関数</span></div><h3>辞書順比較</h3><p>2つの小文字の文字列を入力し、<code>strcmp</code> で辞書順が先の方を表示せよ。同じならsameと表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[40], t[20];
+    scanf(&quot;%19s%19s&quot;, s, t);
+    if (strcmp(s,t)&lt;0) printf(&quot;%s\n&quot;,s);
+    else if (strcmp(s,t)&gt;0) printf(&quot;%s\n&quot;,t);
+    else printf(&quot;same\n&quot;);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-41">問題へ</a><a href="#knock-41">#</a></div></article>
+<article class="answer-card" id="knock-42"><div class="problem-meta"><span class="problem-number">No. 42</span><span class="problem-group">文字列操作関数</span></div><h3>先頭3文字の判定</h3><p>英字の文字列を入力し、<code>strncmp</code> を使って先頭がabcか判定せよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[20];
+    scanf(&quot;%19s&quot;, s);
+    if (strncmp(s,&quot;abc&quot;,3)==0) printf(&quot;yes\n&quot;);
+    else printf(&quot;no\n&quot;);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-42">問題へ</a><a href="#knock-42">#</a></div></article>
+<article class="answer-card" id="knock-43"><div class="problem-meta"><span class="problem-number">No. 43</span><span class="problem-group">文字列操作関数</span></div><h3>短い順に結合</h3><p>2つの英字の文字列を短い順に結合して別の配列に保存せよ。同じ長さなら入力順とする。文字列操作関数を使うこと。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[40], t[20];
+    scanf(&quot;%19s%19s&quot;, s, t);
+    char result[40];
+    if (strlen(s)&lt;=strlen(t)) { strcpy(result,s); strcat(result,t); }
+    else { strcpy(result,t); strcat(result,s); }
+    printf(&quot;%s\n&quot;,result);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-43">問題へ</a><a href="#knock-43">#</a></div></article>
+<article class="answer-card" id="knock-44"><div class="problem-meta"><span class="problem-number">No. 44</span><span class="problem-group">文字列操作関数</span></div><h3>名前の検索</h3><p>5人の英字名を配列に入力し、検索名と一致する人数を <code>strcmp</code> で数えよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char names[5][20], target[20];
+    int count=0;
+    for(int i=0;i&lt;5;i++) scanf(&quot;%19s&quot;,names[i]);
+    scanf(&quot;%19s&quot;,target);
+    for(int i=0;i&lt;5;i++) if(strcmp(names[i],target)==0) count++;
+    printf(&quot;%d\n&quot;,count);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-44">問題へ</a><a href="#knock-44">#</a></div></article>
+<article class="answer-card" id="knock-45"><div class="problem-meta"><span class="problem-number">No. 45</span><span class="problem-group">変数のスコープ</span></div><h3>ローカル変数</h3><p>mainと別関数でそれぞれローカル変数xを宣言し、mainでは10、別関数では20を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+void show(void) { int x=20; printf(&quot;%d\n&quot;,x); }
+
+int main(void)
+{
+    int x=10;
+    printf(&quot;%d\n&quot;,x);
+    show();
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-45">問題へ</a><a href="#knock-45">#</a></div></article>
+<article class="answer-card" id="knock-46"><div class="problem-meta"><span class="problem-number">No. 46</span><span class="problem-group">変数のスコープ</span></div><h3>変数のスコープ</h3><p>mainでxを10に初期化し、if文の中（条件は常に成立するものとする）で別のxを20に初期化せよ。if文の中と外でxを表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int x=10;
+    if (1) { int x=20; printf(&quot;%d\n&quot;,x); }
+    printf(&quot;%d\n&quot;,x);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-46">問題へ</a><a href="#knock-46">#</a></div></article>
+<article class="answer-card" id="knock-47"><div class="problem-meta"><span class="problem-number">No. 47</span><span class="problem-group">変数のスコープ</span></div><h3>繰り返し回数</h3><p>for文で1〜10を表示し、終了後にfor文で使った変数を利用して繰り返し回数10を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int i;
+    for(i=1;i&lt;=10;i++) printf(&quot;%d\n&quot;,i);
+    printf(&quot;%d\n&quot;,i-1);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-47">問題へ</a><a href="#knock-47">#</a></div></article>
+<article class="answer-card" id="knock-48"><div class="problem-meta"><span class="problem-number">No. 48</span><span class="problem-group">変数のスコープ</span></div><h3>戻り値で受け渡す</h3><p>整数を3倍して返すtriple関数を作り、mainで入力した整数の3倍を表示せよ。グローバル変数は使わないこと。</p><pre><code>#include &lt;stdio.h&gt;
+
+int triple(int n) { return n*3; }
+
+int main(void)
+{
+    int n;
+    scanf(&quot;%d&quot;,&amp;n);
+    printf(&quot;%d\n&quot;,triple(n));
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-48">問題へ</a><a href="#knock-48">#</a></div></article>
+<article class="answer-card" id="knock-49"><div class="problem-meta"><span class="problem-number">No. 49</span><span class="problem-group">変数のスコープ</span></div><h3>グローバル変数</h3><p>グローバル変数scoreを0で初期化し、add関数を3回呼び出して毎回10加算し、mainで最終値を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int score=0;
+void add(void) { score+=10; }
+
+int main(void)
+{
+    for(int i=0;i&lt;3;i++) add();
+    printf(&quot;%d\n&quot;,score);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-49">問題へ</a><a href="#knock-49">#</a></div></article>
+<article class="answer-card" id="knock-50"><div class="problem-meta"><span class="problem-number">No. 50</span><span class="problem-group">変数のスコープ</span></div><h3>グローバル変数の合計</h3><p>グローバル変数x,yに整数を入力し、add関数で合計をグローバル変数zに保存せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int x,y,z;
+void add(void) { z=x+y; }
+
+int main(void)
+{
+    scanf(&quot;%d%d&quot;,&amp;x,&amp;y);
+    add();
+    printf(&quot;%d\n&quot;,z);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-50">問題へ</a><a href="#knock-50">#</a></div></article>
+<article class="answer-card" id="knock-51"><div class="problem-meta"><span class="problem-number">No. 51</span><span class="problem-group">変数のスコープ</span></div><h3>1からnの合計</h3><p>グローバル変数nに1〜100を入力し、goukei関数で1〜nの合計をグローバル変数sumに保存せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int n,sum;
+void goukei(void) { sum=0; for(int i=1;i&lt;=n;i++) sum+=i; }
+
+int main(void)
+{
+    scanf(&quot;%d&quot;,&amp;n);
+    goukei();
+    printf(&quot;%d\n&quot;,sum);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-51">問題へ</a><a href="#knock-51">#</a></div></article>
+<article class="answer-card" id="knock-52"><div class="problem-meta"><span class="problem-number">No. 52</span><span class="problem-group">変数のスコープ</span></div><h3>同名の変数</h3><p>グローバル変数xを100、mainのローカル変数xを10とし、別関数とmainでそれぞれのxを表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int x=100;
+void show(void) { printf(&quot;%d\n&quot;,x); }
+
+int main(void)
+{
+    int x=10;
+    show();
+    printf(&quot;%d\n&quot;,x);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-52">問題へ</a><a href="#knock-52">#</a></div></article>
+<article class="answer-card" id="knock-53"><div class="problem-meta"><span class="problem-number">No. 53</span><span class="problem-group">変数の寿命</span></div><h3>ローカル変数の寿命</h3><p>関数内で通常のローカル変数countを0に初期化し、1加えて表示する関数を3回呼び出せ。</p><pre><code>#include &lt;stdio.h&gt;
+
+void show(void) { int count=0; count++; printf(&quot;%d\n&quot;,count); }
+
+int main(void)
+{
+    for(int i=0;i&lt;3;i++) show();
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-53">問題へ</a><a href="#knock-53">#</a></div></article>
+<article class="answer-card" id="knock-54"><div class="problem-meta"><span class="problem-number">No. 54</span><span class="problem-group">変数の寿命</span></div><h3>HPの更新</h3><p>HP100をdamage関数内で20減らし、戻り値を使ってmainのHPを80にせよ。グローバル変数は使わないこと。</p><pre><code>#include &lt;stdio.h&gt;
+
+int damage(int hp) { hp-=20; return hp; }
+
+int main(void)
+{
+    int hp=100;
+    hp=damage(hp);
+    printf(&quot;%d\n&quot;,hp);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-54">問題へ</a><a href="#knock-54">#</a></div></article>
+<article class="answer-card" id="knock-55"><div class="problem-meta"><span class="problem-number">No. 55</span><span class="problem-group">変数の寿命</span></div><h3>static変数と回数</h3><p>staticなローカル変数countを使い、関数を呼ぶたびに1、2、3と表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+void show(void) { static int count=0; count++; printf(&quot;%d\n&quot;,count); }
+
+int main(void)
+{
+    for(int i=0;i&lt;3;i++) show();
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-55">問題へ</a><a href="#knock-55">#</a></div></article>
+<article class="answer-card" id="knock-56"><div class="problem-meta"><span class="problem-number">No. 56</span><span class="problem-group">変数の寿命</span></div><h3>整理券</h3><p><code>ticket()</code> を5回呼び出し、static変数で整理券番号1〜5を発行せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+void ticket(void) { static int number=0; number++; printf(&quot;整理券番号：%d\n&quot;,number); }
+
+int main(void)
+{
+    for(int i=0;i&lt;5;i++) ticket();
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-56">問題へ</a><a href="#knock-56">#</a></div></article>
+<article class="answer-card" id="knock-57"><div class="problem-meta"><span class="problem-number">No. 57</span><span class="problem-group">変数の寿命</span></div><h3>これまでの合計</h3><p>整数を受け取る関数を作成し、static変数でこれまでの合計を保存して呼び出すたびに表示せよ。5回入力すること。</p><pre><code>#include &lt;stdio.h&gt;
+
+void add(int n) { static int sum=0; sum+=n; printf(&quot;%d\n&quot;,sum); }
+
+int main(void)
+{
+    int n;
+    for(int i=0;i&lt;5;i++) { scanf(&quot;%d&quot;,&amp;n); add(n); }
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-57">問題へ</a><a href="#knock-57">#</a></div></article>
+<article class="answer-card" id="knock-58"><div class="problem-meta"><span class="problem-number">No. 58</span><span class="problem-group">変数の寿命</span></div><h3>関数ごとの回数</h3><p>attack関数とmagic関数を作り、それぞれstatic変数で独立した呼び出し回数を表示せよ。交互に3回ずつ呼び出すこと。</p><pre><code>#include &lt;stdio.h&gt;
+
+void attack(void) { static int count=0; printf(&quot;attack: %d\n&quot;,++count); }
+void magic(void) { static int count=0; printf(&quot;magic: %d\n&quot;,++count); }
+
+int main(void)
+{
+    for(int i=0;i&lt;3;i++) { attack(); magic(); }
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-58">問題へ</a><a href="#knock-58">#</a></div></article>
+<article class="answer-card" id="knock-59"><div class="problem-meta"><span class="problem-number">No. 59</span><span class="problem-group">変数の寿命</span></div><h3>自動販売機</h3><p>1本150円のジュースを10回購入する処理を関数化し、static変数で販売本数と売上を表示せよ。5本ごとに在庫確認を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+void buy(void) {
+    static int count=0, total=0;
+    count++; total+=150;
+    printf(&quot;%d本 %d円\n&quot;,count,total);
+    if(count%5==0) printf(&quot;在庫確認\n&quot;);
+}
+
+int main(void)
+{
+    for(int i=0;i&lt;10;i++) buy();
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-59">問題へ</a><a href="#knock-59">#</a></div></article>
+<article class="answer-card" id="knock-60"><div class="problem-meta"><span class="problem-number">No. 60</span><span class="problem-group">do-while</span></div><h3>入力制限</h3><p>do-while文を使い、1〜100の整数が入力されるまで再入力を求めよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n;
+    do {
+        printf(&quot;1〜100の整数：&quot;);
+        scanf(&quot;%d&quot;,&amp;n);
+    } while(n&lt;1 || n&gt;100);
+    printf(&quot;%d\n&quot;,n);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-60">問題へ</a><a href="#knock-60">#</a></div></article>
+<article class="answer-card" id="knock-61"><div class="problem-meta"><span class="problem-number">No. 61</span><span class="problem-group">do-while</span></div><h3>パスワード</h3><p>do-while文とstrcmpを使い、英数字のパスワードabc123が入力されるまで再入力を求めよ。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char s[20];
+    do { printf(&quot;パスワード：&quot;); scanf(&quot;%19s&quot;,s); } while(strcmp(s,&quot;abc123&quot;)!=0);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-61">問題へ</a><a href="#knock-61">#</a></div></article>
+<article class="answer-card" id="knock-62"><div class="problem-meta"><span class="problem-number">No. 62</span><span class="problem-group">do-while</span></div><h3>メニュー</h3><p>do-while文を使い、1でHello、2でHelpを表示し、0で終了するメニューを作成せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n;
+    do {
+        printf(&quot;1: Hello / 2: Help / 0: 終了\n&quot;);
+        scanf(&quot;%d&quot;,&amp;n);
+        if(n==1) printf(&quot;Hello\n&quot;);
+        else if(n==2) printf(&quot;Help\n&quot;);
+    } while(n!=0);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-62">問題へ</a><a href="#knock-62">#</a></div></article>
+<article class="answer-card" id="knock-63"><div class="problem-meta"><span class="problem-number">No. 63</span><span class="problem-group">do-while</span></div><h3>合計と入力回数</h3><p>do-while文で正の整数を入力し、毎回継続するか（1/0）を確認し、終了時に合計と入力回数を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n,next,total=0,count=0;
+    do {
+        scanf(&quot;%d&quot;,&amp;n);
+        total+=n; count++;
+        printf(&quot;続けますか？ 1/0：&quot;);
+        scanf(&quot;%d&quot;,&amp;next);
+    } while(next==1);
+    printf(&quot;合計：%d 回数：%d\n&quot;,total,count);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-63">問題へ</a><a href="#knock-63">#</a></div></article>
+<article class="answer-card" id="knock-64"><div class="problem-meta"><span class="problem-number">No. 64</span><span class="problem-group">do-while</span></div><h3>買い物</h3><p>do-while文で商品の正の整数価格を入力し、毎回現在の合計を表示せよ。継続確認1/0で終了し、購入点数と合計を表示せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n,next,total=0,count=0;
+    do {
+        scanf(&quot;%d&quot;,&amp;n);
+        total+=n; count++;
+        printf(&quot;現在の合計：%d\n&quot;,total);
+        printf(&quot;続けますか？ 1/0：&quot;);
+        scanf(&quot;%d&quot;,&amp;next);
+    } while(next==1);
+    printf(&quot;合計：%d 回数：%d\n&quot;,total,count);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-64">問題へ</a><a href="#knock-64">#</a></div></article>
+<article class="answer-card" id="knock-65"><div class="problem-meta"><span class="problem-number">No. 65</span><span class="problem-group">do-while</span></div><h3>割引会計</h3><p>買い物の合計が1000円以上なら10%割引し、1円未満を切り捨てた支払額を表示せよ。do-while文を使うこと。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int n,next,total=0,count=0;
+    do {
+        scanf(&quot;%d&quot;,&amp;n);
+        total+=n; count++;
+        printf(&quot;続けますか？ 1/0：&quot;);
+        scanf(&quot;%d&quot;,&amp;next);
+    } while(next==1);
+    if(total&gt;=1000) total=total / 10 * 9 + total % 10 * 9 / 10;
+    printf(&quot;支払額：%d円\n&quot;,total);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-65">問題へ</a><a href="#knock-65">#</a></div></article>
+<article class="answer-card" id="knock-66"><div class="problem-meta"><span class="problem-number">No. 66</span><span class="problem-group">do-while</span></div><h3>繰り返し計算</h3><p>do-while文で2整数と演算子+または-を入力して計算し、継続確認1/0で繰り返せ。</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int x,y,next;
+    char op;
+    do {
+        scanf(&quot;%d %c %d&quot;,&amp;x,&amp;op,&amp;y);
+        if(op==&#x27;+&#x27;) printf(&quot;%d\n&quot;,x+y);
+        else printf(&quot;%d\n&quot;,x-y);
+        scanf(&quot;%d&quot;,&amp;next);
+    } while(next==1);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-66">問題へ</a><a href="#knock-66">#</a></div></article>
+<article class="answer-card" id="knock-67"><div class="problem-meta"><span class="problem-number">No. 67</span><span class="problem-group">do-while</span></div><h3>サイコロ</h3><p>do-while文でサイコロを振り、6が出るまで繰り返して回数を表示せよ。randとsrand(time(NULL))を使うこと。</p><pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;time.h&gt;
+
+int main(void)
+{
+    int n,count=0;
+    srand(time(NULL));
+    do { n=rand()%6+1; count++; printf(&quot;%d\n&quot;,n); } while(n!=6);
+    printf(&quot;%d回\n&quot;,count);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-67">問題へ</a><a href="#knock-67">#</a></div></article>
+<article class="answer-card" id="knock-68"><div class="problem-meta"><span class="problem-number">No. 68</span><span class="problem-group">do-while</span></div><h3>発券メニュー</h3><p>do-while文で1なら発券、0なら終了とし、ticket関数のstatic変数で整理券番号を管理せよ。</p><pre><code>#include &lt;stdio.h&gt;
+
+void ticket(void) { static int number=0; number++; printf(&quot;整理券番号：%d\n&quot;,number); }
+
+int main(void)
+{
+    int n;
+    do { scanf(&quot;%d&quot;,&amp;n); if(n==1) ticket(); } while(n!=0);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-68">問題へ</a><a href="#knock-68">#</a></div></article>
+<article class="answer-card" id="knock-69"><div class="problem-meta"><span class="problem-number">No. 69</span><span class="problem-group">do-while</span></div><h3>ポイントカード</h3><p>do-while文で購入金額（正の整数）を入力し、100円につき1ポイントを付与せよ。関数内のstatic変数でこれまでの合計ポイントを保存し、毎回表示せよ。継続確認1/0で終了すること。</p><pre><code>#include &lt;stdio.h&gt;
+
+void add(int price) { static int point=0; point+=price/100; printf(&quot;%dポイント\n&quot;,point); }
+
+int main(void)
+{
+    int price,next;
+    do { scanf(&quot;%d&quot;,&amp;price); add(price); scanf(&quot;%d&quot;,&amp;next); } while(next==1);
+    return 0;
+}
+</code></pre><div class="problem-actions"><a href="./index.html#knock-69">問題へ</a><a href="#knock-69">#</a></div></article>
+</div></section></main><footer class="site-footer">基礎プロ 後期100本ノック</footer></body></html>
